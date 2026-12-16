@@ -1,0 +1,199 @@
+{
+ "events": {
+  "CleanData": [],
+  "CyberEvent1-4-A": [
+   [
+    0,
+    20001762,
+    20001943
+   ]
+  ],
+  "CyberEvent1-4-B": [
+   [
+    1,
+    20003679,
+    20003861
+   ],
+   [
+    2,
+    20005048,
+    20005223
+   ]
+  ],
+  "LeakEvent1": [
+   [
+    3,
+    30000540,
+    30001367
+   ]
+  ],
+  "SensorEvent1": [
+   [
+    4,
+    40001183,
+    40001359
+   ]
+  ],
+  "SensorEvent23": [
+   [
+    5,
+    50000918,
+    50000948
+   ]
+  ],
+  "LeakEvent2": [
+   [
+    6,
+    60000535,
+    60001148
+   ]
+  ],
+  "LeakEvent3": [
+   [
+    7,
+    70000659,
+    70001354
+   ]
+  ],
+  "SensorEvent45": [
+   [
+    8,
+    80000853,
+    80000951
+   ]
+  ],
+  "SensorEvent67": [
+   [
+    9,
+    90000555,
+    90000622
+   ],
+   [
+    10,
+    90001241,
+    90001294
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "idx": 0,
+   "name": "CleanData",
+   "role": "normal",
+   "n_seconds": 9743,
+   "n_events": 0,
+   "type": "",
+   "event_types": null
+  },
+  {
+   "idx": 1,
+   "name": "CyberEvent1-4-A",
+   "role": "pool",
+   "n_seconds": 2700,
+   "n_events": 1,
+   "type": "cyberattack",
+   "event_types": null
+  },
+  {
+   "idx": 2,
+   "name": "CyberEvent1-4-B",
+   "role": "eval",
+   "n_seconds": 3169,
+   "n_events": 2,
+   "type": "cyberattack",
+   "event_types": null
+  },
+  {
+   "idx": 3,
+   "name": "LeakEvent1",
+   "role": "pool",
+   "n_seconds": 1368,
+   "n_events": 1,
+   "type": "leak",
+   "event_types": null
+  },
+  {
+   "idx": 4,
+   "name": "SensorEvent1",
+   "role": "pool",
+   "n_seconds": 1360,
+   "n_events": 1,
+   "type": "sensor failure",
+   "event_types": null
+  },
+  {
+   "idx": 5,
+   "name": "SensorEvent23",
+   "role": "pool",
+   "n_seconds": 1362,
+   "n_events": 1,
+   "type": "sensor failure",
+   "event_types": null
+  },
+  {
+   "idx": 6,
+   "name": "LeakEvent2",
+   "role": "eval",
+   "n_seconds": 1385,
+   "n_events": 1,
+   "type": "leak",
+   "event_types": null
+  },
+  {
+   "idx": 7,
+   "name": "LeakEvent3",
+   "role": "eval",
+   "n_seconds": 1355,
+   "n_events": 1,
+   "type": "leak",
+   "event_types": null
+  },
+  {
+   "idx": 8,
+   "name": "SensorEvent45",
+   "role": "eval",
+   "n_seconds": 1361,
+   "n_events": 1,
+   "type": "sensor failure",
+   "event_types": null
+  },
+  {
+   "idx": 9,
+   "name": "SensorEvent67",
+   "role": "eval",
+   "n_seconds": 1362,
+   "n_events": 2,
+   "type": "sensor failure",
+   "event_types": null
+  }
+ ],
+ "options": {
+  "merge_gap_s": 0,
+  "min_event_s": 1
+ },
+ "time": {
+  "dt_s": 1,
+  "bin_s": 5,
+  "win_s": 120,
+  "hop_s": 60,
+  "win_bins": 24,
+  "tol_s": 60
+ },
+ "reference": {
+  "policies": {
+   "CleanData": "trailing",
+   "cyber": "trailing",
+   "LeakEvent1": "prefix",
+   "SensorEvent1": "prefix",
+   "SensorEvent23": "prefix",
+   "LeakEvent2": "prefix",
+   "LeakEvent3": "prefix",
+   "SensorEvent45": "prefix",
+   "SensorEvent67": "prefix"
+  },
+  "level_window_s": 7200,
+  "prefix_s": 400,
+  "long_record_s": 3600,
+  "onset_scored_s": 3600
+ }
+}

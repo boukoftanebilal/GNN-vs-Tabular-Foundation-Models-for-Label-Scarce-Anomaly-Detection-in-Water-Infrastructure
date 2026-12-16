@@ -1,0 +1,615 @@
+{
+ "events": {
+  "anomaly-free": [],
+  "other/5": [
+   [
+    0,
+    1581178608,
+    1581179036
+   ]
+  ],
+  "other/6": [
+   [
+    1,
+    1581179829,
+    1581180249
+   ]
+  ],
+  "other/7": [
+   [
+    2,
+    1581181031,
+    1581181393
+   ]
+  ],
+  "other/8": [
+   [
+    3,
+    1581182232,
+    1581182653
+   ]
+  ],
+  "other/9": [
+   [
+    4,
+    1581183438,
+    1581183858
+   ]
+  ],
+  "other/10": [
+   [
+    5,
+    1581184664,
+    1581185282
+   ]
+  ],
+  "other/11": [
+   [
+    6,
+    1581186042,
+    1581186516
+   ]
+  ],
+  "other/12": [
+   [
+    7,
+    1581187491,
+    1581187914
+   ]
+  ],
+  "other/13": [
+   [
+    8,
+    1581188249,
+    1581188600
+   ]
+  ],
+  "other/14": [
+   [
+    9,
+    1581189988,
+    1581190305
+   ]
+  ],
+  "other/1": [
+   [
+    10,
+    1583078030,
+    1583078226
+   ]
+  ],
+  "other/2": [
+   [
+    11,
+    1583080496,
+    1583080852
+   ]
+  ],
+  "other/3": [
+   [
+    12,
+    1583081633,
+    1583082052
+   ]
+  ],
+  "other/4": [
+   [
+    13,
+    1583082833,
+    1583083249
+   ]
+  ],
+  "valve1/0": [
+   [
+    14,
+    1583749473,
+    1583749892
+   ]
+  ],
+  "valve1/1": [
+   [
+    15,
+    1583750673,
+    1583751093
+   ]
+  ],
+  "valve1/2": [
+   [
+    16,
+    1583751940,
+    1583752293
+   ]
+  ],
+  "valve1/3": [
+   [
+    17,
+    1583753074,
+    1583753495
+   ]
+  ],
+  "valve1/4": [
+   [
+    18,
+    1583754276,
+    1583754695
+   ]
+  ],
+  "valve1/5": [
+   [
+    19,
+    1583755476,
+    1583755895
+   ]
+  ],
+  "valve1/6": [
+   [
+    20,
+    1583756676,
+    1583757096
+   ]
+  ],
+  "valve1/7": [
+   [
+    21,
+    1583757877,
+    1583758297
+   ]
+  ],
+  "valve1/8": [
+   [
+    22,
+    1583759078,
+    1583759497
+   ]
+  ],
+  "valve1/9": [
+   [
+    23,
+    1583760278,
+    1583760698
+   ]
+  ],
+  "valve1/10": [
+   [
+    24,
+    1583761479,
+    1583761898
+   ]
+  ],
+  "valve1/11": [
+   [
+    25,
+    1583762679,
+    1583763100
+   ]
+  ],
+  "valve1/12": [
+   [
+    26,
+    1583763880,
+    1583764300
+   ]
+  ],
+  "valve1/13": [
+   [
+    27,
+    1583765081,
+    1583765500
+   ]
+  ],
+  "valve1/14": [
+   [
+    28,
+    1583766281,
+    1583766700
+   ]
+  ],
+  "valve1/15": [
+   [
+    29,
+    1583767481,
+    1583767901
+   ]
+  ],
+  "valve2/0": [
+   [
+    30,
+    1583769990,
+    1583770409
+   ]
+  ],
+  "valve2/1": [
+   [
+    31,
+    1583771190,
+    1583771610
+   ]
+  ],
+  "valve2/2": [
+   [
+    32,
+    1583772391,
+    1583772810
+   ]
+  ],
+  "valve2/3": [
+   [
+    33,
+    1583773591,
+    1583774011
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "idx": 0,
+   "name": "anomaly-free",
+   "role": "normal",
+   "n_seconds": 9961,
+   "n_events": 0,
+   "type": "",
+   "event_types": null
+  },
+  {
+   "idx": 1,
+   "name": "other/5",
+   "role": "pool",
+   "n_seconds": 1209,
+   "n_events": 1,
+   "type": "rotor imbalance",
+   "event_types": null
+  },
+  {
+   "idx": 2,
+   "name": "other/6",
+   "role": "pool",
+   "n_seconds": 1201,
+   "n_events": 1,
+   "type": "rotor imbalance",
+   "event_types": null
+  },
+  {
+   "idx": 3,
+   "name": "other/7",
+   "role": "pool",
+   "n_seconds": 1142,
+   "n_events": 1,
+   "type": "rotor imbalance",
+   "event_types": null
+  },
+  {
+   "idx": 4,
+   "name": "other/8",
+   "role": "pool",
+   "n_seconds": 1203,
+   "n_events": 1,
+   "type": "rotor imbalance",
+   "event_types": null
+  },
+  {
+   "idx": 5,
+   "name": "other/9",
+   "role": "pool",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "rotor imbalance",
+   "event_types": null
+  },
+  {
+   "idx": 6,
+   "name": "other/10",
+   "role": "pool",
+   "n_seconds": 1399,
+   "n_events": 1,
+   "type": "water amount",
+   "event_types": null
+  },
+  {
+   "idx": 7,
+   "name": "other/11",
+   "role": "pool",
+   "n_seconds": 1255,
+   "n_events": 1,
+   "type": "water amount",
+   "event_types": null
+  },
+  {
+   "idx": 8,
+   "name": "other/12",
+   "role": "pool",
+   "n_seconds": 1204,
+   "n_events": 1,
+   "type": "cavitation (draining)",
+   "event_types": null
+  },
+  {
+   "idx": 9,
+   "name": "other/13",
+   "role": "pool",
+   "n_seconds": 1135,
+   "n_events": 1,
+   "type": "cavitation (two-phase)",
+   "event_types": null
+  },
+  {
+   "idx": 10,
+   "name": "other/14",
+   "role": "pool",
+   "n_seconds": 952,
+   "n_events": 1,
+   "type": "hot water supply",
+   "event_types": null
+  },
+  {
+   "idx": 11,
+   "name": "other/1",
+   "role": "pool",
+   "n_seconds": 781,
+   "n_events": 1,
+   "type": "leak / addition",
+   "event_types": null
+  },
+  {
+   "idx": 12,
+   "name": "other/2",
+   "role": "pool",
+   "n_seconds": 1064,
+   "n_events": 1,
+   "type": "leak / addition",
+   "event_types": null
+  },
+  {
+   "idx": 13,
+   "name": "other/3",
+   "role": "pool",
+   "n_seconds": 1199,
+   "n_events": 1,
+   "type": "leak / addition",
+   "event_types": null
+  },
+  {
+   "idx": 14,
+   "name": "other/4",
+   "role": "pool",
+   "n_seconds": 1257,
+   "n_events": 1,
+   "type": "leak / addition",
+   "event_types": null
+  },
+  {
+   "idx": 15,
+   "name": "valve1/0",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 16,
+   "name": "valve1/1",
+   "role": "eval",
+   "n_seconds": 1201,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 17,
+   "name": "valve1/2",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 18,
+   "name": "valve1/3",
+   "role": "eval",
+   "n_seconds": 1202,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 19,
+   "name": "valve1/4",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 20,
+   "name": "valve1/5",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 21,
+   "name": "valve1/6",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 22,
+   "name": "valve1/7",
+   "role": "eval",
+   "n_seconds": 1201,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 23,
+   "name": "valve1/8",
+   "role": "eval",
+   "n_seconds": 1199,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 24,
+   "name": "valve1/9",
+   "role": "eval",
+   "n_seconds": 1201,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 25,
+   "name": "valve1/10",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 26,
+   "name": "valve1/11",
+   "role": "eval",
+   "n_seconds": 1201,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 27,
+   "name": "valve1/12",
+   "role": "eval",
+   "n_seconds": 1201,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 28,
+   "name": "valve1/13",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 29,
+   "name": "valve1/14",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 30,
+   "name": "valve1/15",
+   "role": "eval",
+   "n_seconds": 1201,
+   "n_events": 1,
+   "type": "valve closing (inlet)",
+   "event_types": null
+  },
+  {
+   "idx": 31,
+   "name": "valve2/0",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (outlet)",
+   "event_types": null
+  },
+  {
+   "idx": 32,
+   "name": "valve2/1",
+   "role": "eval",
+   "n_seconds": 1201,
+   "n_events": 1,
+   "type": "valve closing (outlet)",
+   "event_types": null
+  },
+  {
+   "idx": 33,
+   "name": "valve2/2",
+   "role": "eval",
+   "n_seconds": 1200,
+   "n_events": 1,
+   "type": "valve closing (outlet)",
+   "event_types": null
+  },
+  {
+   "idx": 34,
+   "name": "valve2/3",
+   "role": "eval",
+   "n_seconds": 1059,
+   "n_events": 1,
+   "type": "valve closing (outlet)",
+   "event_types": null
+  }
+ ],
+ "options": {
+  "merge_gap_s": 0,
+  "min_event_s": 1
+ },
+ "time": {
+  "dt_s": 1,
+  "bin_s": 5,
+  "win_s": 120,
+  "hop_s": 60,
+  "win_bins": 24,
+  "tol_s": 60
+ },
+ "reference": {
+  "policies": {
+   "anomaly-free": "trailing",
+   "other/5": "prefix",
+   "other/6": "prefix",
+   "other/7": "prefix",
+   "other/8": "prefix",
+   "other/9": "prefix",
+   "other/10": "prefix",
+   "other/11": "prefix",
+   "other/12": "prefix",
+   "other/13": "prefix",
+   "other/14": "prefix",
+   "other/1": "prefix",
+   "other/2": "prefix",
+   "other/3": "prefix",
+   "other/4": "prefix",
+   "valve1/0": "prefix",
+   "valve1/1": "prefix",
+   "valve1/2": "prefix",
+   "valve1/3": "prefix",
+   "valve1/4": "prefix",
+   "valve1/5": "prefix",
+   "valve1/6": "prefix",
+   "valve1/7": "prefix",
+   "valve1/8": "prefix",
+   "valve1/9": "prefix",
+   "valve1/10": "prefix",
+   "valve1/11": "prefix",
+   "valve1/12": "prefix",
+   "valve1/13": "prefix",
+   "valve1/14": "prefix",
+   "valve1/15": "prefix",
+   "valve2/0": "prefix",
+   "valve2/1": "prefix",
+   "valve2/2": "prefix",
+   "valve2/3": "prefix"
+  },
+  "level_window_s": 7200,
+  "prefix_s": 400,
+  "long_record_s": 3600,
+  "onset_scored_s": 3600
+ }
+}
