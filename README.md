@@ -7,6 +7,10 @@ The study compares 13 detectors on five public datasets of water infrastructure,
 chronological protocol: graph neural networks, tabular foundation models (TabPFN, TabICL), few-label deep detectors,
 gradient boosting and zero-label references.
 
+An interactive companion, the [Water Digital Twin](https://boukoftanebilal.github.io/water-digital-twin/), replays the
+evaluation period of each dataset with the recorded sensor values and the stored scores of the detectors, and lets you
+inject faults into the replay.
+
 The article can be checked at two levels:
 
 1. **From the stored runs, without training.** Every table and figure is recomputed from the per-run records and the
