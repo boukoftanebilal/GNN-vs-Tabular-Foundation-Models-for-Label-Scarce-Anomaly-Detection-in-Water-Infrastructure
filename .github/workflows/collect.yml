@@ -1,0 +1,46 @@
+name: Collect v0.5 artifacts
+
+# Merges the per-job artifacts (v05-*) of one or more runs of the 'v0.5 revision' workflow into one archive, so that
+# finished jobs can be analysed before a run ends and reruns of failed jobs replace their first attempt. Runs are
+# given oldest first; a later run's job output overwrites the same files of an earlier one.
+on:
+  workflow_dispatch:
+    inputs:
+      runs:
+        description: "space-separated run ids of 'v0.5 revision', oldest first"
+        type: string
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and merge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUNS: ${{ inputs.runs }}
+        run: |
+          mkdir -p bundle
+          for run in $RUNS; do
+            mkdir -p "dl_$run"
+            for a in $(gh api "repos/$REPO/actions/runs/$run/artifacts?per_page=100" --jq '.artifacts[] | select(.expired == false) | .name'); do
+              case "$a" in v05-bundle|v05-collected) continue ;; esac
+              gh run download "$run" -R "$REPO" -n "$a" -D "dl_$run/$a" || echo "could not download $a of run $run"
+              cp -r "dl_$run/$a"/. bundle/ 2>/dev/null || true
+              echo "run $run: $a" >> "$GITHUB_STEP_SUMMARY"
+            done
+          done
+          (cd bundle && zip -qr ../v05_collected.zip .)
+          ls -la v05_collected.zip
+          echo "runs.jsonl lines: $(find bundle -name runs.jsonl -exec cat {} + | wc -l)" >> "$GITHUB_STEP_SUMMARY"
+          find bundle -name runs.jsonl | sort >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v05-collected
+          path: v05_collected.zip
+          retention-days: 30

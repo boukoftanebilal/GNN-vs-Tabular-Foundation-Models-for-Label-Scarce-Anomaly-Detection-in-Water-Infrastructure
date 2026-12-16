@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article given under preferred-citation."
+title: "Code and results of 'Graph Neural Networks versus Tabular Foundation Models for Label-Scarce Anomaly Detection in Water Infrastructure: A Comparison on Five Datasets'"
+type: software
+authors:
+  - family-names: Boukoftane
+    given-names: Bilal
+    orcid: "https://orcid.org/0009-0009-8742-6090"
+    affiliation: "Research Group in Advanced Telecommunications (GRITA), Universidad Católica San Antonio de Murcia (UCAM), Spain"
+  - family-names: "Navarro Ruiz"
+    given-names: "Juan Miguel"
+    orcid: "https://orcid.org/0000-0002-1409-8745"
+    affiliation: "Research Group in Advanced Telecommunications (GRITA), Universidad Católica San Antonio de Murcia (UCAM), Spain"
+  - family-names: "Pita Lozano"
+    given-names: Antonio
+    orcid: "https://orcid.org/0000-0003-2134-1800"
+    affiliation: "Research Group in Advanced Telecommunications (GRITA), Universidad Católica San Antonio de Murcia (UCAM), Spain"
+repository-code: "https://github.com/boukoftanebilal/GNN-vs-Tabular-Foundation-Models-for-Label-Scarce-Anomaly-Detection-in-Water-Infrastructure"
+license: MIT
+keywords:
+  - anomaly detection
+  - water infrastructure
+  - label scarcity
+  - graph neural networks
+  - tabular foundation models
+  - threshold calibration
+  - industrial control systems
+preferred-citation:
+  type: article
+  status: submitted
+  title: "Graph Neural Networks versus Tabular Foundation Models for Label-Scarce Anomaly Detection in Water Infrastructure: A Comparison on Five Datasets"
+  authors:
+    - family-names: Boukoftane
+      given-names: Bilal
+    - family-names: "Navarro Ruiz"
+      given-names: "Juan Miguel"
+    - family-names: "Pita Lozano"
+      given-names: Antonio
+  year: 2026

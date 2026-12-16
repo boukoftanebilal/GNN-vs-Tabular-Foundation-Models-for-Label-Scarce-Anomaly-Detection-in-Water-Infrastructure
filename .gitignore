@@ -1,0 +1,27 @@
+# raw datasets (fetched by get_data.sh)
+data/
+# outputs of the pipeline: prepared datasets, new runs, job outputs
+work/
+results/*/
+results/log_*.txt
+out/
+# extracted per-window scores of the stored runs (article_results/unpack_scores.py)
+article_results/runs/*/*/scores/
+# outputs of the table scripts and PDF copies of the figures
+/tables/
+/supplementary_tables.tex
+analysis_v07/tex/
+article_results/figures/*.pdf
+# TabPFN environments, checkpoints and model caches (setup_tabpfn_v1.sh, setup_tabpfn_current.sh)
+v1env/
+curenv/
+models/
+tabpfn_models/
+hf_cache/
+# python / editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+Thumbs.db

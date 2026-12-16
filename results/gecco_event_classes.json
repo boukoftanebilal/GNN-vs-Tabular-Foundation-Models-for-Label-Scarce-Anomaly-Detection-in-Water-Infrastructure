@@ -1,0 +1,359 @@
+{
+ "0": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 9.506947194794853,
+  "channel": "Redox",
+  "duration_s": 1080
+ },
+ "1": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 9.118769455247762,
+  "channel": "Redox",
+  "duration_s": 1080
+ },
+ "2": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 9.60399162968166,
+  "channel": "Redox",
+  "duration_s": 1080
+ },
+ "3": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 9.529002748178206,
+  "channel": "Redox",
+  "duration_s": 1080
+ },
+ "4": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 9.484891641411545,
+  "channel": "Redox",
+  "duration_s": 1080
+ },
+ "5": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 9.917180487725343,
+  "channel": "Redox",
+  "duration_s": 1080
+ },
+ "6": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 8.873952812692487,
+  "channel": "Redox",
+  "duration_s": 1080
+ },
+ "7": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 9.334913878404683,
+  "channel": "Redox",
+  "duration_s": 1080
+ },
+ "8": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 8.816875658631323,
+  "channel": "Redox",
+  "duration_s": 1260
+ },
+ "9": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 9.748880328745239,
+  "channel": "Redox",
+  "duration_s": 1260
+ },
+ "10": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 8.938811360907874,
+  "channel": "Redox",
+  "duration_s": 1260
+ },
+ "11": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 8.854685178717071,
+  "channel": "Redox",
+  "duration_s": 1260
+ },
+ "12": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 8.789463756569143,
+  "channel": "Redox",
+  "duration_s": 1260
+ },
+ "13": {
+  "cls": "large (> 20 SD)",
+  "role": "pool",
+  "maxdev": 43.131840196494636,
+  "channel": "Redox",
+  "duration_s": 11880
+ },
+ "14": {
+  "cls": "moderate (2-20 SD)",
+  "role": "pool",
+  "maxdev": 10.243003247631364,
+  "channel": "Cl",
+  "duration_s": 15180
+ },
+ "15": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 19.725199102882446,
+  "channel": "Trueb",
+  "duration_s": 600
+ },
+ "16": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 0.9358278571047061,
+  "channel": "pH",
+  "duration_s": 1320
+ },
+ "17": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 0.6126884462881921,
+  "channel": "pH",
+  "duration_s": 1320
+ },
+ "18": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 1.2415002727418722,
+  "channel": "pH",
+  "duration_s": 1320
+ },
+ "19": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 0.6840120371715342,
+  "channel": "Leit",
+  "duration_s": 1320
+ },
+ "20": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 0.7019503920857076,
+  "channel": "Cl",
+  "duration_s": 1320
+ },
+ "21": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 0.18263913022919953,
+  "channel": "Cl",
+  "duration_s": 1320
+ },
+ "22": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 1.6761823159546818,
+  "channel": "Trueb",
+  "duration_s": 1320
+ },
+ "23": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 0.8761928683176848,
+  "channel": "Leit",
+  "duration_s": 1320
+ },
+ "24": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 0.2904622312078843,
+  "channel": "Cl",
+  "duration_s": 1320
+ },
+ "25": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 1.3335379011864694,
+  "channel": "pH",
+  "duration_s": 1320
+ },
+ "26": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 0.6623419060119005,
+  "channel": "Cl",
+  "duration_s": 1320
+ },
+ "27": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 1.003891973224017,
+  "channel": "Leit",
+  "duration_s": 1320
+ },
+ "28": {
+  "cls": "subtle (< 2 SD)",
+  "role": "eval",
+  "maxdev": 1.0355912718785725,
+  "channel": "pH",
+  "duration_s": 1320
+ },
+ "29": {
+  "cls": "large (> 20 SD)",
+  "role": "eval",
+  "maxdev": 97.59325291481764,
+  "channel": "Redox",
+  "duration_s": 9420
+ },
+ "30": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.882111628694143,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "31": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.882111628694143,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "32": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.882111628694143,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "33": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.22904862125239,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "34": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.680448190748014,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "35": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.882111628694143,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "36": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.882111628694143,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "37": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.882111628694143,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "38": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 7.271530681279783,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "39": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 7.426330801562276,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "40": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 7.587177801543292,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "41": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.882111628694143,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "42": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.611816106169631,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "43": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.882111628694143,
+  "channel": "Leit",
+  "duration_s": 1380
+ },
+ "44": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 5.911116566485083,
+  "channel": "pH",
+  "duration_s": 1740
+ },
+ "45": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 5.934687743666651,
+  "channel": "pH",
+  "duration_s": 1740
+ },
+ "46": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 4.9216367719331595,
+  "channel": "pH",
+  "duration_s": 1740
+ },
+ "47": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.596209645973355,
+  "channel": "pH",
+  "duration_s": 1740
+ },
+ "48": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 6.987236363650318,
+  "channel": "pH",
+  "duration_s": 1740
+ },
+ "49": {
+  "cls": "moderate (2-20 SD)",
+  "role": "eval",
+  "maxdev": 5.810970916405596,
+  "channel": "pH",
+  "duration_s": 1740
+ },
+ "50": {
+  "cls": "large (> 20 SD)",
+  "role": "eval",
+  "maxdev": 75.58758952525947,
+  "channel": "Redox",
+  "duration_s": 4620
+ }
+}

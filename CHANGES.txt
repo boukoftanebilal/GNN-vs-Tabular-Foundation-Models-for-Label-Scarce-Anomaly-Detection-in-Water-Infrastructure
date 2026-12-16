@@ -1,0 +1,9 @@
+Draft 0.5 (5 Nov 2026): the experiments of the article (workflow v05.yml: event-grouped and purged validation split, causal
+reference on every record, TabICL, DevNet, Deep SAD, PCA-SPE, USAD, GDN, Chronos-Bolt, sensitivity runs, clean cost pass)
+and the scripts of the main results (analysis_v05/).
+Draft 0.7 (21 Nov 2026): threshold sensitivity and event-level analysis from the stored scores (analysis_v07/); no model
+was trained again.
+Draft 0.8 (29 Nov 2026): one descriptive analysis added (analysis_v07/threshold_vs_detector.py).
+16 Dec 2026: repository prepared for submission. Added the stored runs of the article and the outputs of the analyses
+(article_results/), the licence and the citation file. Removed the scripts and outputs of the earlier protocols
+(drafts 0.3 and 0.4).

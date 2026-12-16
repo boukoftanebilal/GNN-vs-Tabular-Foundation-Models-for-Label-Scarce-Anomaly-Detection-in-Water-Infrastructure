@@ -1,0 +1,247 @@
+{
+ "0": {
+  "cls": "injected value",
+  "role": "pool",
+  "maxdev": 5.4990000000000006,
+  "channel": "WaterLevel",
+  "actuators": [],
+  "duration_s": 1000
+ },
+ "1": {
+  "cls": "actuator switching",
+  "role": "pool",
+  "maxdev": 0.44267060066859115,
+  "channel": "SoilHumidity2",
+  "actuators": [
+   "WaterPumpFromTank"
+  ],
+  "duration_s": 290
+ },
+ "2": {
+  "cls": "actuator switching",
+  "role": "pool",
+  "maxdev": 0.6015722070102665,
+  "channel": "AirQuality",
+  "actuators": [
+   "WaterPumpToTank"
+  ],
+  "duration_s": 1717
+ },
+ "3": {
+  "cls": "injected value",
+  "role": "pool",
+  "maxdev": 1.0,
+  "channel": "WaterLevel",
+  "actuators": [],
+  "duration_s": 282
+ },
+ "4": {
+  "cls": "injected value",
+  "role": "pool",
+  "maxdev": 4.9553343243359445,
+  "channel": "SoilHumidity1",
+  "actuators": [],
+  "duration_s": 170
+ },
+ "5": {
+  "cls": "actuator switching",
+  "role": "pool",
+  "maxdev": 42.58912556438805,
+  "channel": "Temperature",
+  "actuators": [
+   "WaterPumpToTank",
+   "Light"
+  ],
+  "duration_s": 118
+ },
+ "6": {
+  "cls": "actuator switching",
+  "role": "pool",
+  "maxdev": 0.4187258537443497,
+  "channel": "SoilHumidity1",
+  "actuators": [
+   "WaterPumpFromTank"
+  ],
+  "duration_s": 134
+ },
+ "7": {
+  "cls": "injected value",
+  "role": "pool",
+  "maxdev": 15.272037914691943,
+  "channel": "WaterLevel",
+  "actuators": [],
+  "duration_s": 1055
+ },
+ "8": {
+  "cls": "injected value",
+  "role": "pool",
+  "maxdev": 11.133333333333333,
+  "channel": "WaterLevel",
+  "actuators": [],
+  "duration_s": 330
+ },
+ "9": {
+  "cls": "actuator switching",
+  "role": "pool",
+  "maxdev": 0.16099781213691125,
+  "channel": "SoilHumidity2",
+  "actuators": [
+   "Light"
+  ],
+  "duration_s": 169
+ },
+ "10": {
+  "cls": "no measurable shift",
+  "role": "eval",
+  "maxdev": 0.10966495250224251,
+  "channel": "SoilHumidity2",
+  "actuators": [],
+  "duration_s": 695
+ },
+ "11": {
+  "cls": "no measurable shift",
+  "role": "eval",
+  "maxdev": 1.7819626066768446,
+  "channel": "LightIntensity",
+  "actuators": [],
+  "duration_s": 348
+ },
+ "12": {
+  "cls": "actuator switching",
+  "role": "eval",
+  "maxdev": 0.5449015272657031,
+  "channel": "Ec",
+  "actuators": [
+   "Light"
+  ],
+  "duration_s": 1250
+ },
+ "13": {
+  "cls": "injected value",
+  "role": "eval",
+  "maxdev": 24.407654276797402,
+  "channel": "HeatIndex",
+  "actuators": [],
+  "duration_s": 270
+ },
+ "14": {
+  "cls": "actuator switching",
+  "role": "eval",
+  "maxdev": 2.1623522289930945,
+  "channel": "LightIntensity",
+  "actuators": [
+   "Light"
+  ],
+  "duration_s": 510
+ },
+ "15": {
+  "cls": "actuator switching",
+  "role": "eval",
+  "maxdev": 1.147335372204542,
+  "channel": "AirQuality",
+  "actuators": [
+   "Light"
+  ],
+  "duration_s": 241
+ },
+ "16": {
+  "cls": "injected value",
+  "role": "eval",
+  "maxdev": 5.4760180863326156,
+  "channel": "SoilHumidity2",
+  "actuators": [],
+  "duration_s": 661
+ },
+ "17": {
+  "cls": "actuator switching",
+  "role": "eval",
+  "maxdev": 0.12408138449267556,
+  "channel": "LightIntensity",
+  "actuators": [
+   "WaterPumpToTank"
+  ],
+  "duration_s": 915
+ },
+ "18": {
+  "cls": "injected value",
+  "role": "eval",
+  "maxdev": 19.89821373465495,
+  "channel": "WaterTemperature",
+  "actuators": [],
+  "duration_s": 533
+ },
+ "19": {
+  "cls": "injected value",
+  "role": "eval",
+  "maxdev": 5.5,
+  "channel": "WaterLevel",
+  "actuators": [],
+  "duration_s": 100
+ },
+ "20": {
+  "cls": "injected value",
+  "role": "eval",
+  "maxdev": 35.5497515246742,
+  "channel": "Temperature",
+  "actuators": [],
+  "duration_s": 182
+ },
+ "21": {
+  "cls": "actuator switching",
+  "role": "eval",
+  "maxdev": 0.627529876801913,
+  "channel": "SoilHumidity2",
+  "actuators": [
+   "Light"
+  ],
+  "duration_s": 357
+ },
+ "22": {
+  "cls": "actuator switching",
+  "role": "eval",
+  "maxdev": 0.9860853070819281,
+  "channel": "SoilHumidity2",
+  "actuators": [
+   "WaterPumpToTank",
+   "WaterPumpFromTank",
+   "Light"
+  ],
+  "duration_s": 968
+ },
+ "23": {
+  "cls": "injected value",
+  "role": "eval",
+  "maxdev": 8.153076421129475,
+  "channel": "HeatIndex",
+  "actuators": [],
+  "duration_s": 1183
+ },
+ "24": {
+  "cls": "actuator switching",
+  "role": "eval",
+  "maxdev": 0.46401641136950145,
+  "channel": "SoilHumidity2",
+  "actuators": [
+   "Light"
+  ],
+  "duration_s": 1771
+ },
+ "25": {
+  "cls": "injected value",
+  "role": "eval",
+  "maxdev": 106.75243083227203,
+  "channel": "Tds",
+  "actuators": [],
+  "duration_s": 686
+ },
+ "26": {
+  "cls": "actuator switching",
+  "role": "eval",
+  "maxdev": 0.49904561419555604,
+  "channel": "SoilHumidity2",
+  "actuators": [
+   "Light"
+  ],
+  "duration_s": 424
+ }
+}

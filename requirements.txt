@@ -1,0 +1,12 @@
+# Python 3.11.  Install PyTorch first with the CPU wheel (much smaller than the default CUDA build on Linux):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# The runs of the article (5 November 2026) used torch 2.15.0, recorded in article_results/runs/timing/, and the releases
+# of the other packages that were current on that day.
+torch>=2.3
+scikit-learn>=1.6
+pandas>=2.2
+numpy>=1.26
+scipy>=1.12
+matplotlib>=3.8
+openpyxl>=3.1
+# TabPFN v1 (tabpfn==0.1.10) is installed in its own venv by setup_tabpfn_v1.sh, not from this file.

@@ -1,0 +1,99 @@
+name: v0.5 revision
+
+# Review of 5 Nov 2026 (docs/V05_REVISION.md): corrected protocol, new baselines and the sensitivity runs. One job per
+# (task, dataset) from ci/plan.py; each job runs ci/run_task.sh and uploads ../out/. The bundle job merges every job's
+# output into the artifact v05-bundle (per-run records, per-window scores, window metadata, label timing, timing pass).
+on:
+  workflow_dispatch:
+    inputs:
+      tasks:
+        description: "all, or a comma-separated list of main, window, fixed, extra, graphtype, tabpfn2, timing"
+        type: string
+        default: all
+      smoke:
+        description: "quick check: SKAB (and a HAI job), budgets 1 and 14, one seed"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: python3 ci/plan.py "${{ inputs.tasks }}" "${{ inputs.smoke }}" >> "$GITHUB_OUTPUT"
+
+  run:
+    needs: plan
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - uses: actions/cache@v4
+        with:
+          path: data
+          key: data-${{ matrix.dataset }}-v1
+      - uses: actions/cache@v4
+        with:
+          path: models
+          key: tabpfn-v1-checkpoint
+      - uses: actions/cache@v4
+        with:
+          path: hf_cache
+          key: hf-v05-${{ matrix.task }}
+      - name: Set up
+        run: bash ci/setup.sh "${{ matrix.dataset }}" "${{ matrix.envs }}"
+      - name: Run
+        working-directory: code
+        env:
+          SMOKE: ${{ inputs.smoke }}
+          HF_HOME: ${{ github.workspace }}/hf_cache
+          TABPFN_MODEL_CACHE_DIR: ${{ github.workspace }}/hf_cache/tabpfn
+          TABPFN_ALLOW_CPU_LARGE_DATASET: "1"
+          TABPFN_NO_BROWSER: "1"
+        run: bash ../ci/run_task.sh "${{ matrix.task }}" "${{ matrix.dataset }}" "${{ matrix.arg }}"
+      - name: Upload
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v05-${{ matrix.name }}
+          path: out/
+          if-no-files-found: warn
+          retention-days: 30
+
+  bundle:
+    needs: run
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: v05-*
+          path: dl
+      - name: Merge
+        run: |
+          mkdir -p bundle
+          for d in dl/v05-*; do cp -r "$d"/. bundle/; done
+          (cd bundle && zip -qr ../v05_bundle.zip .)
+          ls -la v05_bundle.zip
+          echo "runs.jsonl lines: $(find bundle -name runs.jsonl -exec cat {} + | wc -l)" >> "$GITHUB_STEP_SUMMARY"
+          find bundle -name runs.jsonl | sort >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v05-bundle
+          path: v05_bundle.zip
+          retention-days: 30
