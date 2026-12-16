@@ -1,0 +1,123 @@
+{
+ "0": {
+  "segment": "CyberEvent1-4-A",
+  "role": "pool",
+  "start": 20001762,
+  "end": 20001943,
+  "duration_s": 182,
+  "top_channel": "VFD 1",
+  "top_dev": 7.424801826477051,
+  "process": "cyberattack",
+  "type": "cyberattack"
+ },
+ "1": {
+  "segment": "CyberEvent1-4-B",
+  "role": "eval",
+  "start": 20003679,
+  "end": 20003861,
+  "duration_s": 183,
+  "top_channel": "VFD 1",
+  "top_dev": 8.426789283752441,
+  "process": "cyberattack",
+  "type": "cyberattack"
+ },
+ "2": {
+  "segment": "CyberEvent1-4-B",
+  "role": "eval",
+  "start": 20005048,
+  "end": 20005223,
+  "duration_s": 176,
+  "top_channel": "VFD 1",
+  "top_dev": 7.827733039855957,
+  "process": "cyberattack",
+  "type": "cyberattack"
+ },
+ "3": {
+  "segment": "LeakEvent1",
+  "role": "pool",
+  "start": 30000540,
+  "end": 30001367,
+  "duration_s": 828,
+  "top_channel": "Water Flow 3",
+  "top_dev": 10.722808837890625,
+  "process": "leak",
+  "type": "leak"
+ },
+ "4": {
+  "segment": "SensorEvent1",
+  "role": "pool",
+  "start": 40001183,
+  "end": 40001359,
+  "duration_s": 177,
+  "top_channel": "Pressure 1 Out",
+  "top_dev": 96.14061737060547,
+  "process": "sensor failure",
+  "type": "sensor failure"
+ },
+ "5": {
+  "segment": "SensorEvent23",
+  "role": "pool",
+  "start": 50000918,
+  "end": 50000948,
+  "duration_s": 31,
+  "top_channel": "Water Flow 1",
+  "top_dev": 0.8640267848968506,
+  "process": "sensor failure",
+  "type": "sensor failure"
+ },
+ "6": {
+  "segment": "LeakEvent2",
+  "role": "eval",
+  "start": 60000535,
+  "end": 60001148,
+  "duration_s": 614,
+  "top_channel": "Water Flow 2",
+  "top_dev": 2.778712034225464,
+  "process": "leak",
+  "type": "leak"
+ },
+ "7": {
+  "segment": "LeakEvent3",
+  "role": "eval",
+  "start": 70000659,
+  "end": 70001354,
+  "duration_s": 696,
+  "top_channel": "Water Flow 2",
+  "top_dev": 3.013702154159546,
+  "process": "leak",
+  "type": "leak"
+ },
+ "8": {
+  "segment": "SensorEvent45",
+  "role": "eval",
+  "start": 80000853,
+  "end": 80000951,
+  "duration_s": 99,
+  "top_channel": "Pressure 3 In",
+  "top_dev": 2.684217929840088,
+  "process": "sensor failure",
+  "type": "sensor failure"
+ },
+ "9": {
+  "segment": "SensorEvent67",
+  "role": "eval",
+  "start": 90000555,
+  "end": 90000622,
+  "duration_s": 68,
+  "top_channel": "Water Flow 1",
+  "top_dev": 8.459670066833496,
+  "process": "sensor failure",
+  "type": "sensor failure"
+ },
+ "10": {
+  "segment": "SensorEvent67",
+  "role": "eval",
+  "start": 90001241,
+  "end": 90001294,
+  "duration_s": 54,
+  "top_channel": "Pressure 4 In",
+  "top_dev": 10.744828224182129,
+  "process": "sensor failure",
+  "type": "sensor failure"
+ }
+}

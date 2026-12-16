@@ -1,0 +1,35 @@
+dataset,role,segment,event,duration_s,n_points,footprint,top_point,top_shift,top_ratio,step_point,step_r2,onset_lag_s,decay_lag_s,decay_censored
+skab,pool,other/5,0,429,2,multi,Accelerometer2RMS,116.2494,110.8616,Accelerometer1RMS,0.9989,0,0,False
+skab,pool,other/6,1,421,3,multi,Accelerometer2RMS,89.179,85.7356,Accelerometer1RMS,0.8561,30,-40,False
+skab,pool,other/7,2,363,3,multi,Accelerometer2RMS,86.8932,82.5392,Accelerometer2RMS,0.8732,35,-15,False
+skab,pool,other/8,3,422,0,none,Accelerometer2RMS,0.5592,0.4959,,nan,nan,nan,False
+skab,pool,other/9,4,421,5,multi,Accelerometer2RMS,94.2693,87.7979,Accelerometer1RMS,0.9419,60,-5,False
+skab,pool,other/10,5,619,4,multi,Thermocouple,3.1652,9.2322,Thermocouple,0.973,70,nan,True
+skab,pool,other/11,6,475,3,multi,Thermocouple,1.113,3.3319,Accelerometer2RMS,0.8479,0,-60,False
+skab,pool,other/12,7,424,4,multi,Volume Flow RateRMS,52.9397,60.9885,Volume Flow RateRMS,0.9406,75,-15,False
+skab,pool,other/13,8,352,2,multi,Volume Flow RateRMS,8.1111,10.1555,Thermocouple,0.5265,-60,nan,True
+skab,pool,other/14,9,318,3,multi,Thermocouple,5.6126,17.6751,Thermocouple,0.9835,30,nan,True
+skab,pool,other/1,10,197,2,multi,Temperature,5.7395,16.7381,Volume Flow RateRMS,0.9348,50,nan,True
+skab,pool,other/2,11,357,1,single,Volume Flow RateRMS,1.676,2.0196,Volume Flow RateRMS,0.4428,nan,nan,False
+skab,pool,other/3,12,420,2,multi,Temperature,1.6097,5.2567,Volume Flow RateRMS,0.9299,10,5,False
+skab,pool,other/4,13,417,2,multi,Volume Flow RateRMS,2.6119,2.946,Volume Flow RateRMS,0.8016,30,nan,True
+skab,eval,valve1/0,14,420,1,single,Temperature,4.5137,14.8828,Temperature,0.9057,65,nan,True
+skab,eval,valve1/1,15,421,1,single,Temperature,1.5113,4.444,Temperature,0.4541,nan,nan,False
+skab,eval,valve1/2,16,354,1,single,Temperature,0.9653,2.9385,Temperature,0.0996,nan,nan,False
+skab,eval,valve1/3,17,422,2,multi,Temperature,0.8478,2.3256,Volume Flow RateRMS,0.7604,55,-55,False
+skab,eval,valve1/4,18,420,0,none,Temperature,0.2688,0.7383,,nan,nan,nan,False
+skab,eval,valve1/5,19,420,2,multi,Volume Flow RateRMS,1.1584,1.3061,Volume Flow RateRMS,0.7559,50,-45,False
+skab,eval,valve1/6,20,421,1,single,Temperature,0.5042,1.4776,Temperature,0.0571,nan,nan,False
+skab,eval,valve1/7,21,421,1,single,Volume Flow RateRMS,1.6588,1.8165,Volume Flow RateRMS,0.8012,55,-60,False
+skab,eval,valve1/8,22,420,2,multi,Temperature,0.8051,2.3486,Volume Flow RateRMS,0.9596,5,0,False
+skab,eval,valve1/9,23,421,2,multi,Volume Flow RateRMS,2.2566,2.7461,Volume Flow RateRMS,0.7789,50,-50,False
+skab,eval,valve1/10,24,420,2,multi,Temperature,2.2437,6.2734,Volume Flow RateRMS,0.8766,60,-40,False
+skab,eval,valve1/11,25,422,2,multi,Volume Flow RateRMS,2.244,2.5705,Volume Flow RateRMS,0.7656,55,-60,False
+skab,eval,valve1/12,26,421,2,multi,Temperature,1.771,4.8814,Volume Flow RateRMS,0.9756,5,-5,False
+skab,eval,valve1/13,27,420,2,multi,Temperature,1.7805,4.9226,Volume Flow RateRMS,0.8089,50,-50,False
+skab,eval,valve1/14,28,420,1,single,Volume Flow RateRMS,1.967,2.2457,Volume Flow RateRMS,0.8347,60,-40,False
+skab,eval,valve1/15,29,421,2,multi,Temperature,2.805,8.4386,Volume Flow RateRMS,0.7796,60,-60,False
+skab,eval,valve2/0,30,420,1,single,Temperature,1.4993,4.2395,Temperature,0.8719,265,nan,True
+skab,eval,valve2/1,31,421,2,multi,Volume Flow RateRMS,1.4879,1.7985,Volume Flow RateRMS,0.8038,50,-50,False
+skab,eval,valve2/2,32,420,1,single,Temperature,0.3817,1.095,Temperature,0.1014,nan,nan,False
+skab,eval,valve2/3,33,421,2,multi,Temperature,2.1122,6.2046,Volume Flow RateRMS,0.7708,55,nan,True

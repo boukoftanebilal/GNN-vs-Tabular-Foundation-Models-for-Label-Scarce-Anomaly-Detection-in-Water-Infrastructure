@@ -1,0 +1,3 @@
+dataset,events,n,none,single,multi,undetermined,median_points,n_points_total,placebo_false_footprint,timed,onset_median_s,onset_q25_s,onset_q75_s,onset_before_label,onset_after_1win,decay_median_s,decay_q25_s,decay_q75_s,decay_beyond_1win,decay_beyond_5win,decay_censored,window_s
+gecco,all,51,14,24,13,0,1.0,9,0.057,35,0.0,0.0,90.0,2,0,0.0,0.0,0.0,0,0,3,720
+gecco,eval,36,14,15,7,0,1.0,9,0.057,22,0.0,0.0,0.0,2,0,0.0,0.0,0.0,0,0,3,720

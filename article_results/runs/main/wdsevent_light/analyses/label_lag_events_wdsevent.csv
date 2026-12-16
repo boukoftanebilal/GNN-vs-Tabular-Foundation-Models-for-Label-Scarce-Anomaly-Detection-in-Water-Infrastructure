@@ -1,0 +1,12 @@
+dataset,role,segment,event,duration_s,n_points,footprint,top_point,top_shift,top_ratio,step_point,step_r2,onset_lag_s,decay_lag_s,decay_censored
+wdsevent,pool,CyberEvent1-4-A,0,182,4,multi,Pressure 1 Out,6.1024,6.3569,Pressure 1 Out,0.8529,125,0,False
+wdsevent,eval,CyberEvent1-4-B,1,183,5,multi,VFD 3,4.8149,30.6863,VFD 3,0.9859,5,-5,False
+wdsevent,eval,CyberEvent1-4-B,2,176,6,multi,VFD 3,4.887,26.7992,VFD 3,0.9924,5,0,False
+wdsevent,pool,LeakEvent1,3,828,6,multi,Pressure 2 Out,9.321,7.0368,Pressure 2 Out,0.9423,0,nan,True
+wdsevent,pool,SensorEvent1,4,177,1,single,Pressure 1 Out,96.1406,87.0181,Pressure 1 Out,0.9487,60,nan,True
+wdsevent,pool,SensorEvent23,5,31,0,none,Water Flow 1,0.864,0.3198,,nan,nan,nan,False
+wdsevent,eval,LeakEvent2,6,614,6,multi,Pressure 2 Out,2.1994,1.5548,VFD 1,0.5914,-5,5,False
+wdsevent,eval,LeakEvent3,7,696,5,multi,Water Flow 2,3.0137,1.6681,Water Flow 2,0.8361,-35,nan,True
+wdsevent,eval,SensorEvent45,8,99,0,none,Pressure 3 In,3.0008,0.9966,,nan,nan,nan,False
+wdsevent,eval,SensorEvent67,9,68,2,multi,Water Flow 1,8.4597,3.0079,Pressure 4 In,0.6718,0,0,False
+wdsevent,eval,SensorEvent67,10,54,1,single,Pressure 4 In,10.7448,3.6982,Pressure 4 In,0.9665,0,0,False
