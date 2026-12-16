@@ -1,0 +1,147 @@
+{
+ "hyp": {
+  "H1": {
+   "r1": "$-$0.08 [$-$0.20, +0.04]",
+   "p": 0.27187281271872815,
+   "holm": 1.0,
+   "d": "$-$0.006 [$-$0.030, +0.019]",
+   "pd": 0.661033896610339,
+   "r5": "$-$0.02 [$-$0.14, +0.10]",
+   "p5": 0.7604239576042395,
+   "n": "25 / 41",
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "H2": {
+   "r1": "$-$0.01 [$-$0.10, +0.09]",
+   "p": 0.9287071292870713,
+   "holm": 1.0,
+   "d": "+0.022 [+0.000, +0.044]",
+   "pd": 0.06079392060793921,
+   "r5": "+0.07 [$-$0.00, +0.15]",
+   "p5": 0.0893910608939106,
+   "n": "41 / 50",
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "H3": {
+   "r1": "+0.00 [$-$0.09, +0.11]",
+   "p": 1.0,
+   "holm": 1.0,
+   "d": "+0.007 [$-$0.010, +0.024]",
+   "pd": 0.46385361463853614,
+   "r5": "$-$0.03 [$-$0.09, +0.04]",
+   "p5": 0.5268473152684732,
+   "n": "25 / 41",
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "H4": {
+   "r1": "$-$0.05 [$-$0.13, +0.04]",
+   "p": 0.3494650534946505,
+   "holm": 1.0,
+   "d": "$-$0.023 [$-$0.058, +0.013]",
+   "pd": 0.23717628237176283,
+   "r5": "$-$0.07 [$-$0.16, +0.02]",
+   "p5": 0.17768223177682232,
+   "n": "30 / 68",
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "H5": {
+   "r1": "+0.13 [+0.06, +0.19]",
+   "p": 0.0018998100189981002,
+   "holm": 0.009499050094990502,
+   "d": "+0.046 [+0.026, +0.066]",
+   "pd": 0.0012998700129987,
+   "r5": "+0.17 [+0.12, +0.23]",
+   "p5": 9.999000099990002e-05,
+   "n": "44 / 47",
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  }
+ },
+ "cat": {
+  "No sensor moved|TabPFN, TabICL": 0.4391,
+  "No sensor moved|GNN, process graph": 0.4478,
+  "No sensor moved|GNN, no graph": 0.313,
+  "No sensor moved|Gradient boosting": 0.2522,
+  "No sensor moved|DevNet, Deep SAD": 0.4174,
+  "No sensor moved|Zero-label references$^{\\dagger}$": 0.3159,
+  "No sensor moved|All 13 detectors": 0.368,
+  "One sensor moved|TabPFN, TabICL": 0.4286,
+  "One sensor moved|GNN, process graph": 0.5286,
+  "One sensor moved|GNN, no graph": 0.3952,
+  "One sensor moved|Gradient boosting": 0.1762,
+  "One sensor moved|DevNet, Deep SAD": 0.3643,
+  "One sensor moved|Zero-label references$^{\\dagger}$": 0.4889,
+  "One sensor moved|All 13 detectors": 0.432,
+  "Several sensors moved|TabPFN, TabICL": 0.7467,
+  "Several sensors moved|GNN, process graph": 0.64,
+  "Several sensors moved|GNN, no graph": 0.5933,
+  "Several sensors moved|Gradient boosting": 0.6667,
+  "Several sensors moved|DevNet, Deep SAD": 0.7333,
+  "Several sensors moved|Zero-label references$^{\\dagger}$": 0.6289,
+  "Several sensors moved|All 13 detectors": 0.667,
+  "Relation disrupted|TabPFN, TabICL": 0.5542,
+  "Relation disrupted|GNN, process graph": 0.6,
+  "Relation disrupted|GNN, no graph": 0.4833,
+  "Relation disrupted|Gradient boosting": 0.4333,
+  "Relation disrupted|DevNet, Deep SAD": 0.5375,
+  "Relation disrupted|Zero-label references$^{\\dagger}$": 0.5569,
+  "Relation disrupted|All 13 detectors": 0.5453,
+  "Relation not disrupted|TabPFN, TabICL": 0.438,
+  "Relation not disrupted|GNN, process graph": 0.54,
+  "Relation not disrupted|GNN, no graph": 0.396,
+  "Relation not disrupted|Gradient boosting": 0.14,
+  "Relation not disrupted|DevNet, Deep SAD": 0.358,
+  "Relation not disrupted|Zero-label references$^{\\dagger}$": 0.4,
+  "Relation not disrupted|All 13 detectors": 0.4,
+  "Seen channel|TabPFN, TabICL": 0.532,
+  "Seen channel|GNN, process graph": 0.384,
+  "Seen channel|GNN, no graph": 0.36,
+  "Seen channel|Gradient boosting": 0.484,
+  "Seen channel|DevNet, Deep SAD": 0.518,
+  "Seen channel|Zero-label references$^{\\dagger}$": 0.3907,
+  "Seen channel|All 13 detectors": 0.4383,
+  "Unseen channel|TabPFN, TabICL": 0.5,
+  "Unseen channel|GNN, process graph": 0.6294,
+  "Unseen channel|GNN, no graph": 0.4529,
+  "Unseen channel|Gradient boosting": 0.2176,
+  "Unseen channel|DevNet, Deep SAD": 0.45,
+  "Unseen channel|Zero-label references$^{\\dagger}$": 0.5059,
+  "Unseen channel|All 13 detectors": 0.4878,
+  "All events|TabPFN, TabICL": 0.5136,
+  "All events|GNN, process graph": 0.5254,
+  "All events|GNN, no graph": 0.4136,
+  "All events|Gradient boosting": 0.3305,
+  "All events|DevNet, Deep SAD": 0.4788,
+  "All events|Zero-label references$^{\\dagger}$": 0.4571,
+  "All events|All 13 detectors": 0.4668
+ },
+ "holm": [
+  1.0,
+  1.0,
+  1.0,
+  1.0,
+  0.009499050094990502
+ ]
+}

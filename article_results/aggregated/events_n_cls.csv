@@ -1,0 +1,16 @@
+dataset,cls,n_events
+gecco,large (> 20 SD),2
+gecco,moderate (2-20 SD),21
+gecco,subtle (< 2 SD),13
+hai,P1,30
+hai,P2,5
+hai,P3,2
+hai,P4,1
+skab,valve closing (inlet),16
+skab,valve closing (outlet),4
+smartfarm,actuator switching,8
+smartfarm,injected value,7
+smartfarm,no measurable shift,2
+wdsevent,cyberattack,2
+wdsevent,leak,2
+wdsevent,sensor failure,3

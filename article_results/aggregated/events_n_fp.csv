@@ -1,0 +1,16 @@
+dataset,footprint,n_events
+gecco,multi,7
+gecco,none,14
+gecco,single,15
+hai,multi,5
+hai,none,28
+hai,single,5
+skab,multi,11
+skab,none,1
+skab,single,8
+smartfarm,multi,2
+smartfarm,none,2
+smartfarm,single,13
+wdsevent,multi,5
+wdsevent,none,1
+wdsevent,single,1

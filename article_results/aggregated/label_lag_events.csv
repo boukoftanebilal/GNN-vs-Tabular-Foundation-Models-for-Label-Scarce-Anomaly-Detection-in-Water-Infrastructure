@@ -1,0 +1,176 @@
+dataset,role,segment,event,duration_s,n_points,footprint,top_point,top_shift,top_ratio,step_point,step_r2,onset_lag_s,decay_lag_s,decay_censored
+gecco,pool,pool-period,0,1080,1,single,Redox,9.4276,3.2149,Redox,0.9949,0.0,0.0,False
+gecco,pool,pool-period,1,1080,1,single,Redox,8.9792,2.6073,Redox,0.9863,0.0,0.0,False
+gecco,pool,pool-period,2,1080,1,single,Redox,9.8513,3.4326,Redox,0.988,0.0,0.0,False
+gecco,pool,pool-period,3,1080,1,single,Redox,9.3903,3.549,Redox,0.995,0.0,0.0,False
+gecco,pool,pool-period,4,1080,1,single,Redox,9.1047,3.1572,Redox,0.9845,0.0,0.0,False
+gecco,pool,pool-period,5,1080,1,single,Redox,10.1478,2.9113,Redox,0.9854,0.0,0.0,False
+gecco,pool,pool-period,6,1080,1,single,Redox,8.7095,2.9065,Redox,0.9945,0.0,0.0,False
+gecco,pool,pool-period,7,1080,1,single,Redox,9.0888,3.4663,Redox,0.988,0.0,0.0,False
+gecco,pool,pool-period,8,1260,2,multi,Redox,8.4785,2.5951,Redox,0.877,480.0,0.0,False
+gecco,pool,pool-period,9,1260,2,multi,Fm_2,2.3699,3.6649,Redox,0.8568,420.0,0.0,False
+gecco,pool,pool-period,10,1260,2,multi,Redox,8.8628,3.1212,Redox,0.8721,420.0,0.0,False
+gecco,pool,pool-period,11,1260,1,single,Redox,8.9929,2.5933,Redox,0.869,420.0,0.0,False
+gecco,pool,pool-period,12,1260,2,multi,Redox,8.8097,2.6886,Redox,0.8728,480.0,0.0,False
+gecco,pool,pool-period,13,11880,2,multi,Redox,42.4695,11.2851,Redox,0.2211,,,False
+gecco,pool,pool-period,14,15180,4,multi,Redox,8.4641,2.5893,Fm_2,0.3754,,,False
+gecco,eval,eval-period,15,600,1,single,Trueb,19.7196,10.8784,Trueb,0.6664,120.0,-120.0,False
+gecco,eval,eval-period,16,1320,0,none,Trueb,1.2557,0.7309,,,,,False
+gecco,eval,eval-period,17,1320,0,none,Leit,0.5259,0.2065,,,,,False
+gecco,eval,eval-period,18,1320,0,none,pH,1.171,0.2298,,,,,False
+gecco,eval,eval-period,19,1320,0,none,pH,1.5162,0.3041,,,,,False
+gecco,eval,eval-period,20,1320,0,none,Fm_2,0.3036,0.4579,,,,,False
+gecco,eval,eval-period,21,1320,0,none,Trueb,0.5112,0.3084,,,,,False
+gecco,eval,eval-period,22,1320,1,single,Trueb,1.7918,1.1314,Trueb,0.8372,-720.0,,True
+gecco,eval,eval-period,23,1320,0,none,Leit,0.7058,0.1748,,,,,False
+gecco,eval,eval-period,24,1320,0,none,Fm_2,0.2179,0.3224,,,,,False
+gecco,eval,eval-period,25,1320,0,none,Fm_2,0.2683,0.4788,,,,,False
+gecco,eval,eval-period,26,1320,0,none,Redox,0.5246,0.1713,,,,,False
+gecco,eval,eval-period,27,1320,0,none,Leit,1.6908,0.579,,,,,False
+gecco,eval,eval-period,28,1320,0,none,Trueb,0.7891,0.4537,,,,,False
+gecco,eval,eval-period,29,9420,3,multi,Redox,97.2778,34.2333,Redox,0.7297,60.0,-720.0,False
+gecco,eval,eval-period,30,1380,1,single,Leit,6.8478,2.4996,Leit,1.0,0.0,0.0,False
+gecco,eval,eval-period,31,1380,2,multi,Leit,6.6091,2.4173,Leit,0.9669,0.0,0.0,False
+gecco,eval,eval-period,32,1380,1,single,Leit,6.8478,2.3361,Leit,1.0,0.0,0.0,False
+gecco,eval,eval-period,33,1380,1,single,Leit,6.198,1.9925,Leit,0.9881,0.0,0.0,False
+gecco,eval,eval-period,34,1380,1,single,Leit,7.2872,2.5642,Leit,0.931,0.0,0.0,False
+gecco,eval,eval-period,35,1380,1,single,Leit,6.9101,2.2995,Leit,0.9883,0.0,0.0,False
+gecco,eval,eval-period,36,1380,1,single,Leit,6.8478,1.6565,Leit,1.0,0.0,0.0,False
+gecco,eval,eval-period,37,1380,1,single,Leit,6.8478,1.9603,Leit,1.0,0.0,0.0,False
+gecco,eval,eval-period,38,1380,1,single,Leit,7.7907,3.1718,Leit,0.9361,0.0,0.0,False
+gecco,eval,eval-period,39,1380,4,multi,Fm_2,5.9771,9.2177,Leit,0.9927,0.0,0.0,False
+gecco,eval,eval-period,40,1380,3,multi,Fm_2,3.2898,3.9733,Leit,0.9163,0.0,0.0,False
+gecco,eval,eval-period,41,1380,1,single,Leit,7.0796,2.5691,Leit,0.9329,0.0,0.0,False
+gecco,eval,eval-period,42,1380,2,multi,Leit,6.226,2.3521,Fm_2,0.9794,0.0,,True
+gecco,eval,eval-period,43,1380,1,single,Leit,6.8478,2.1783,Leit,1.0,0.0,0.0,False
+gecco,eval,eval-period,44,1740,1,single,pH,5.8222,1.2515,pH,0.8719,600.0,0.0,False
+gecco,eval,eval-period,45,1740,0,none,pH,5.7567,0.9898,,,,,False
+gecco,eval,eval-period,46,1740,0,none,pH,4.6254,0.7511,,,,,False
+gecco,eval,eval-period,47,1740,2,multi,pH,7.2687,1.586,Fm_2,0.9706,-120.0,,True
+gecco,eval,eval-period,48,1740,1,single,pH,7.0152,1.2643,pH,0.8512,480.0,0.0,False
+gecco,eval,eval-period,49,1740,1,single,pH,5.501,1.0139,pH,0.8635,600.0,0.0,False
+gecco,eval,eval-period,50,4620,4,multi,Redox,75.4141,22.9649,Redox,0.5902,0.0,-720.0,False
+hai,pool,hai-test1,0,238,2,multi,P1_PCV02D,19.5247,9.494,P1_PCV02Z,0.898,195.0,5.0,False
+hai,pool,hai-test1,1,199,0,none,P1_PP04D,0.8735,0.394,,,,,False
+hai,pool,hai-test1,2,157,2,multi,P1_PCV02D,11.691,5.7413,P1_PCV02Z,0.2199,,,False
+hai,pool,hai-test1,3,165,2,multi,P1_PCV02D,20.6882,9.825,P1_PCV02Z,0.2749,,,False
+hai,pool,hai-test1,4,162,0,none,P1_PP04D,0.703,0.3525,,,,,False
+hai,pool,hai-test1,5,198,0,none,P1_PP04D,2.0323,0.8796,,,,,False
+hai,pool,hai-test1,6,605,0,none,P1_PCV01D,5.8526,0.5795,,,,,False
+hai,pool,hai-test1,7,97,0,none,P1_FCV02Z,1.3337,0.6528,,,,,False
+hai,pool,hai-test1,8,131,0,none,P1_FCV03Z,0.6011,0.1537,,,,,False
+hai,pool,hai-test1,9,56,1,single,P1_FCV02Z,2.107,1.0349,P1_FCV02Z,0.8876,-60.0,1145.0,False
+hai,pool,hai-test1,10,132,0,none,P1_PP04D,1.6356,0.7877,,,,,False
+hai,pool,hai-test1,11,79,0,none,P1_PP04D,0.9535,0.4603,,,,,False
+hai,pool,hai-test1,12,134,0,none,P1_FCV02Z,1.1204,0.5661,,,,,False
+hai,pool,hai-test1,13,628,2,multi,P1_FT03,2.5413,1.1872,P1_FT03Z,0.9774,20.0,15.0,False
+hai,eval,hai-test2,14,133,1,single,P1_PCV02D,2.3894,1.0746,P1_PCV02D,0.2229,,,False
+hai,eval,hai-test2,15,132,2,multi,P1_PCV02D,101.8402,48.7615,P1_PCV02Z,0.9016,85.0,10.0,False
+hai,eval,hai-test2,16,69,0,none,P1_PP04D,0.4141,0.2022,,,,,False
+hai,eval,hai-test2,17,123,0,none,P1_PP04D,0.435,0.2175,,,,,False
+hai,eval,hai-test2,18,86,0,none,P1_PP04D,1.2493,0.5915,,,,,False
+hai,eval,hai-test2,19,197,0,none,P1_FCV02Z,1.973,0.9234,,,,,False
+hai,eval,hai-test2,20,615,0,none,P4_ST_PS,0.6536,0.2807,,,,,False
+hai,eval,hai-test2,21,134,0,none,P1_FCV02Z,2.0253,0.6144,,,,,False
+hai,eval,hai-test2,22,86,1,single,P2_AutoSD,2.3468,1.1332,P2_AutoSD,0.3943,,,False
+hai,eval,hai-test2,23,89,0,none,P1_PP04D,0.2245,0.1047,,,,,False
+hai,eval,hai-test2,24,205,0,none,P1_PP04D,0.3637,0.1808,,,,,False
+hai,eval,hai-test2,25,128,1,single,P2_AutoSD,3.2058,1.6277,P2_AutoSD,0.9913,20.0,,True
+hai,eval,hai-test2,26,540,0,none,P2_SCST,0.7846,0.0581,,,,,False
+hai,eval,hai-test2,27,62,0,none,P1_PP04D,1.8861,0.9165,,,,,False
+hai,eval,hai-test2,28,148,0,none,P1_FCV02Z,0.7234,0.1662,,,,,False
+hai,eval,hai-test2,29,96,0,none,P4_HT_FD,0.2171,0.0959,,,,,False
+hai,eval,hai-test2,30,506,0,none,P1_FCV02Z,1.8695,0.1246,,,,,False
+hai,eval,hai-test2,31,215,0,none,P1_FCV02Z,1.0018,0.4488,,,,,False
+hai,eval,hai-test2,32,132,0,none,P1_FCV02Z,1.0785,0.1972,,,,,False
+hai,eval,hai-test2,33,132,0,none,P1_FCV02Z,1.3331,0.6508,,,,,False
+hai,eval,hai-test2,34,83,0,none,x1002_08_SETPOINT_OUT,1.4814,0.7317,,,,,False
+hai,eval,hai-test2,35,212,0,none,P1_FT02,1.2476,0.1139,,,,,False
+hai,eval,hai-test2,36,80,0,none,P1_PP04D,1.124,0.5492,,,,,False
+hai,eval,hai-test2,37,108,2,multi,P2_SCO,3.6763,1.7785,P2_SIT01,0.8575,25.0,-10.0,False
+hai,eval,hai-test2,38,61,8,multi,P2_VT01,118.1064,38.1832,P2_ManualSD,0.9947,25.0,1350.0,False
+hai,eval,hai-test2,39,119,0,none,P1_PCV02D,0.265,0.128,,,,,False
+hai,eval,hai-test2,40,133,1,single,P1_PCV02D,3.1982,1.515,P1_PCV02D,0.5585,85.0,-5.0,False
+hai,eval,hai-test2,41,156,0,none,P1_FCV02Z,1.4465,0.6868,,,,,False
+hai,eval,hai-test2,42,116,0,none,P1_FCV02Z,1.5162,0.7321,,,,,False
+hai,eval,hai-test2,43,155,3,multi,P1_PCV02D,28.7368,14.7426,P1_PP04D,0.9936,0.0,1325.0,False
+hai,eval,hai-test2,44,96,0,none,P1_FT02,1.1444,0.1292,,,,,False
+hai,eval,hai-test2,45,154,1,single,P2_SCO,2.7465,1.3512,P2_SCO,0.5366,25.0,-50.0,False
+hai,eval,hai-test2,46,2052,5,multi,P1_PCV02D,49.4958,18.1352,P2_ManualSD,1.0,30.0,1580.0,False
+hai,eval,hai-test2,47,530,0,none,P4_HT_PS,0.3161,0.1387,,,,,False
+hai,eval,hai-test2,48,87,0,none,P1_PP04D,1.131,0.5591,,,,,False
+hai,eval,hai-test2,49,120,0,none,x1003_18_SETPOINT_OUT,0.4013,0.1918,,,,,False
+hai,eval,hai-test2,50,190,0,none,P1_FCV02Z,0.947,0.137,,,,,False
+hai,eval,hai-test2,51,123,0,none,x1002_08_SETPOINT_OUT,1.6622,0.7955,,,,,False
+skab,pool,other/5,0,429,2,multi,Accelerometer2RMS,116.2494,110.8616,Accelerometer1RMS,0.9989,0.0,0.0,False
+skab,pool,other/6,1,421,3,multi,Accelerometer2RMS,89.179,85.7356,Accelerometer1RMS,0.8561,30.0,-40.0,False
+skab,pool,other/7,2,363,3,multi,Accelerometer2RMS,86.8932,82.5392,Accelerometer2RMS,0.8732,35.0,-15.0,False
+skab,pool,other/8,3,422,0,none,Accelerometer2RMS,0.5592,0.4959,,,,,False
+skab,pool,other/9,4,421,5,multi,Accelerometer2RMS,94.2693,87.7979,Accelerometer1RMS,0.9419,60.0,-5.0,False
+skab,pool,other/10,5,619,4,multi,Thermocouple,3.1652,9.2322,Thermocouple,0.973,70.0,,True
+skab,pool,other/11,6,475,3,multi,Thermocouple,1.113,3.3319,Accelerometer2RMS,0.8479,0.0,-60.0,False
+skab,pool,other/12,7,424,4,multi,Volume Flow RateRMS,52.9397,60.9885,Volume Flow RateRMS,0.9406,75.0,-15.0,False
+skab,pool,other/13,8,352,2,multi,Volume Flow RateRMS,8.1111,10.1555,Thermocouple,0.5265,-60.0,,True
+skab,pool,other/14,9,318,3,multi,Thermocouple,5.6126,17.6751,Thermocouple,0.9835,30.0,,True
+skab,pool,other/1,10,197,2,multi,Temperature,5.7395,16.7381,Volume Flow RateRMS,0.9348,50.0,,True
+skab,pool,other/2,11,357,1,single,Volume Flow RateRMS,1.676,2.0196,Volume Flow RateRMS,0.4428,,,False
+skab,pool,other/3,12,420,2,multi,Temperature,1.6097,5.2567,Volume Flow RateRMS,0.9299,10.0,5.0,False
+skab,pool,other/4,13,417,2,multi,Volume Flow RateRMS,2.6119,2.946,Volume Flow RateRMS,0.8016,30.0,,True
+skab,eval,valve1/0,14,420,1,single,Temperature,4.5137,14.8828,Temperature,0.9057,65.0,,True
+skab,eval,valve1/1,15,421,1,single,Temperature,1.5113,4.444,Temperature,0.4541,,,False
+skab,eval,valve1/2,16,354,1,single,Temperature,0.9653,2.9385,Temperature,0.0996,,,False
+skab,eval,valve1/3,17,422,2,multi,Temperature,0.8478,2.3256,Volume Flow RateRMS,0.7604,55.0,-55.0,False
+skab,eval,valve1/4,18,420,0,none,Temperature,0.2688,0.7383,,,,,False
+skab,eval,valve1/5,19,420,2,multi,Volume Flow RateRMS,1.1584,1.3061,Volume Flow RateRMS,0.7559,50.0,-45.0,False
+skab,eval,valve1/6,20,421,1,single,Temperature,0.5042,1.4776,Temperature,0.0571,,,False
+skab,eval,valve1/7,21,421,1,single,Volume Flow RateRMS,1.6588,1.8165,Volume Flow RateRMS,0.8012,55.0,-60.0,False
+skab,eval,valve1/8,22,420,2,multi,Temperature,0.8051,2.3486,Volume Flow RateRMS,0.9596,5.0,0.0,False
+skab,eval,valve1/9,23,421,2,multi,Volume Flow RateRMS,2.2566,2.7461,Volume Flow RateRMS,0.7789,50.0,-50.0,False
+skab,eval,valve1/10,24,420,2,multi,Temperature,2.2437,6.2734,Volume Flow RateRMS,0.8766,60.0,-40.0,False
+skab,eval,valve1/11,25,422,2,multi,Volume Flow RateRMS,2.244,2.5705,Volume Flow RateRMS,0.7656,55.0,-60.0,False
+skab,eval,valve1/12,26,421,2,multi,Temperature,1.771,4.8814,Volume Flow RateRMS,0.9756,5.0,-5.0,False
+skab,eval,valve1/13,27,420,2,multi,Temperature,1.7805,4.9226,Volume Flow RateRMS,0.8089,50.0,-50.0,False
+skab,eval,valve1/14,28,420,1,single,Volume Flow RateRMS,1.967,2.2457,Volume Flow RateRMS,0.8347,60.0,-40.0,False
+skab,eval,valve1/15,29,421,2,multi,Temperature,2.805,8.4386,Volume Flow RateRMS,0.7796,60.0,-60.0,False
+skab,eval,valve2/0,30,420,1,single,Temperature,1.4993,4.2395,Temperature,0.8719,265.0,,True
+skab,eval,valve2/1,31,421,2,multi,Volume Flow RateRMS,1.4879,1.7985,Volume Flow RateRMS,0.8038,50.0,-50.0,False
+skab,eval,valve2/2,32,420,1,single,Temperature,0.3817,1.095,Temperature,0.1014,,,False
+skab,eval,valve2/3,33,421,2,multi,Temperature,2.1122,6.2046,Volume Flow RateRMS,0.7708,55.0,,True
+smartfarm,pool,pool-period,0,1000,1,single,WaterLevel,5.4716,3.0003,WaterLevel,0.8085,400.0,0.0,False
+smartfarm,pool,pool-period,1,290,0,none,WaterPumpFromTank,1.0,0.7073,,,,,False
+smartfarm,pool,pool-period,2,1717,1,single,Light,2.1303,1.0531,Light,0.7689,365.0,,True
+smartfarm,pool,pool-period,3,282,0,none,WaterLevel,0.9895,0.8271,,,,,False
+smartfarm,pool,pool-period,4,170,1,single,SoilHumidity1,4.7737,2.7574,SoilHumidity1,0.9939,5.0,0.0,False
+smartfarm,pool,pool-period,5,118,3,multi,Temperature,41.8796,39.6834,Temperature,0.9962,0.0,0.0,False
+smartfarm,pool,pool-period,6,134,0,none,WaterPumpFromTank,0.9571,0.7848,,,,,False
+smartfarm,pool,pool-period,7,1055,1,single,WaterLevel,15.2,7.8012,WaterLevel,0.8831,5.0,-50.0,False
+smartfarm,pool,pool-period,8,330,1,single,WaterLevel,8.8657,7.3824,WaterLevel,0.6616,-60.0,-5.0,False
+smartfarm,pool,pool-period,9,169,1,single,Light,2.0152,1.8297,Light,0.9985,0.0,,True
+smartfarm,eval,eval-period,10,695,1,single,Light,2.0271,1.2713,Light,0.0,,,False
+smartfarm,eval,eval-period,11,348,1,single,LightIntensity,1.7725,1.2313,LightIntensity,0.9964,0.0,0.0,False
+smartfarm,eval,eval-period,12,1250,1,single,Light,2.0191,1.0681,Light,0.999,5.0,0.0,False
+smartfarm,eval,eval-period,13,270,1,single,HeatIndex,23.9566,17.8516,HeatIndex,0.7043,0.0,-60.0,False
+smartfarm,eval,eval-period,14,510,4,multi,LightIntensity,2.1385,1.4984,Light,0.9993,0.0,,True
+smartfarm,eval,eval-period,15,241,1,single,Light,1.994,1.5175,Light,0.9988,5.0,0.0,False
+smartfarm,eval,eval-period,16,661,0,none,SoilHumidity2,5.2246,0.7444,,,,,False
+smartfarm,eval,eval-period,17,915,0,none,WaterPumpToTank,0.9946,0.4985,,,,,False
+smartfarm,eval,eval-period,18,533,1,single,WaterTemperature,19.8359,14.638,WaterTemperature,0.9972,0.0,0.0,False
+smartfarm,eval,eval-period,19,100,3,multi,SoilHumidity2,32.8021,6.2183,SoilHumidity2,0.9807,-40.0,,True
+smartfarm,eval,eval-period,20,182,1,single,Temperature,34.9636,28.9601,Temperature,0.9942,5.0,0.0,False
+smartfarm,eval,eval-period,21,357,1,single,Light,2.0103,1.3017,Light,0.9964,5.0,0.0,False
+smartfarm,eval,eval-period,22,968,1,single,Light,2.023,1.1318,Light,0.2984,,,False
+smartfarm,eval,eval-period,23,1183,1,single,HeatIndex,8.1843,2.9623,HeatIndex,0.9899,5.0,-5.0,False
+smartfarm,eval,eval-period,24,1771,1,single,Light,2.0226,1.1017,Light,0.9956,0.0,-5.0,False
+smartfarm,eval,eval-period,25,686,1,single,Tds,106.0373,44.5819,Tds,0.9992,5.0,0.0,False
+smartfarm,eval,eval-period,26,424,1,single,Light,2.0224,1.4549,Light,0.9976,0.0,0.0,False
+wdsevent,pool,CyberEvent1-4-A,0,182,4,multi,Pressure 1 Out,6.1024,6.3569,Pressure 1 Out,0.8529,125.0,0.0,False
+wdsevent,eval,CyberEvent1-4-B,1,183,5,multi,VFD 3,4.8149,30.6863,VFD 3,0.9859,5.0,-5.0,False
+wdsevent,eval,CyberEvent1-4-B,2,176,6,multi,VFD 3,4.887,26.7992,VFD 3,0.9924,5.0,0.0,False
+wdsevent,pool,LeakEvent1,3,828,6,multi,Pressure 2 Out,9.321,7.0368,Pressure 2 Out,0.9423,0.0,,True
+wdsevent,pool,SensorEvent1,4,177,1,single,Pressure 1 Out,96.1406,87.0181,Pressure 1 Out,0.9487,60.0,,True
+wdsevent,pool,SensorEvent23,5,31,0,none,Water Flow 1,0.864,0.3198,,,,,False
+wdsevent,eval,LeakEvent2,6,614,6,multi,Pressure 2 Out,2.1994,1.5548,VFD 1,0.5914,-5.0,5.0,False
+wdsevent,eval,LeakEvent3,7,696,5,multi,Water Flow 2,3.0137,1.6681,Water Flow 2,0.8361,-35.0,,True
+wdsevent,eval,SensorEvent45,8,99,0,none,Pressure 3 In,3.0008,0.9966,,,,,False
+wdsevent,eval,SensorEvent67,9,68,2,multi,Water Flow 1,8.4597,3.0079,Pressure 4 In,0.6718,0.0,0.0,False
+wdsevent,eval,SensorEvent67,10,54,1,single,Pressure 4 In,10.7448,3.6982,Pressure 4 In,0.9665,0.0,0.0,False

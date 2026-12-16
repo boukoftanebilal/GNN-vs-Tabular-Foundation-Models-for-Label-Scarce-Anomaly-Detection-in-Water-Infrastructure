@@ -1,0 +1,565 @@
+{
+ "regret_sel": {
+  "dataset": 0.1698581591710491,
+  "detector": 0.06779999392471106,
+  "family": 0.025592384588474043,
+  "interaction": 0.7623418469042398,
+  "friedman_detectors_p": 0.678542537510423,
+  "friedman_families_p": 0.36442738248027656,
+  "family_means": {
+   "Few-label deep": 0.2088,
+   "GNN": 0.1369,
+   "TFM": 0.1792,
+   "Trees": 0.1652,
+   "Zero-label": 0.1744
+  },
+  "family_by_dataset": {
+   "Few-label deep": {
+    "hai": 0.096,
+    "skab": 0.1862,
+    "smartfarm": 0.3314,
+    "wdsevent": 0.2984,
+    "gecco": 0.1317
+   },
+   "GNN": {
+    "hai": 0.0433,
+    "skab": 0.1371,
+    "smartfarm": 0.135,
+    "wdsevent": 0.2427,
+    "gecco": 0.1265
+   },
+   "TFM": {
+    "hai": 0.1355,
+    "skab": 0.0921,
+    "smartfarm": 0.1588,
+    "wdsevent": 0.208,
+    "gecco": 0.3014
+   },
+   "Trees": {
+    "hai": 0.0883,
+    "skab": 0.3263,
+    "smartfarm": 0.1444,
+    "wdsevent": 0.0952,
+    "gecco": 0.1717
+   },
+   "Zero-label": {
+    "hai": 0.0709,
+    "skab": 0.4178,
+    "smartfarm": 0.1234,
+    "wdsevent": 0.1237,
+    "gecco": 0.1363
+   }
+  },
+  "dataset_means": {
+   "hai": 0.0797,
+   "skab": 0.2603,
+   "smartfarm": 0.1651,
+   "wdsevent": 0.1888,
+   "gecco": 0.1615
+  }
+ },
+ "regret_rule1": {
+  "dataset": 0.3675309030016697,
+  "detector": 0.060621537696231756,
+  "family": 0.024211793429512934,
+  "interaction": 0.5718475593020985,
+  "friedman_detectors_p": 0.925722806602734,
+  "friedman_families_p": 0.5511539551195802,
+  "family_means": {
+   "Few-label deep": 0.1187,
+   "GNN": 0.1546,
+   "TFM": 0.1316,
+   "Trees": 0.2071,
+   "Zero-label": 0.1744
+  },
+  "family_by_dataset": {
+   "Few-label deep": {
+    "hai": 0.0349,
+    "skab": 0.0983,
+    "smartfarm": 0.1443,
+    "wdsevent": 0.131,
+    "gecco": 0.1852
+   },
+   "GNN": {
+    "hai": 0.0435,
+    "skab": 0.379,
+    "smartfarm": 0.0795,
+    "wdsevent": 0.1382,
+    "gecco": 0.133
+   },
+   "TFM": {
+    "hai": 0.0517,
+    "skab": 0.127,
+    "smartfarm": 0.1264,
+    "wdsevent": 0.1763,
+    "gecco": 0.1765
+   },
+   "Trees": {
+    "hai": 0.0174,
+    "skab": 0.7751,
+    "smartfarm": 0.0533,
+    "wdsevent": 0.0462,
+    "gecco": 0.1434
+   },
+   "Zero-label": {
+    "hai": 0.0709,
+    "skab": 0.4178,
+    "smartfarm": 0.1234,
+    "wdsevent": 0.1237,
+    "gecco": 0.1363
+   }
+  },
+  "dataset_means": {
+   "hai": 0.052,
+   "skab": 0.3425,
+   "smartfarm": 0.1115,
+   "wdsevent": 0.1303,
+   "gecco": 0.1498
+  }
+ },
+ "span": {
+  "dataset": 0.36032252345972227,
+  "detector": 0.10850452798294209,
+  "family": 0.041156953961433755,
+  "interaction": 0.5311729485573357,
+  "friedman_detectors_p": 0.42888714879767054,
+  "friedman_families_p": 0.4510414901436538,
+  "family_means": {
+   "Few-label deep": 0.3263,
+   "GNN": 0.3214,
+   "TFM": 0.2812,
+   "Trees": 0.2788,
+   "Zero-label": 0.2536
+  },
+  "family_by_dataset": {
+   "Few-label deep": {
+    "hai": 0.1949,
+    "skab": 0.1498,
+    "smartfarm": 0.6771,
+    "wdsevent": 0.2134,
+    "gecco": 0.3963
+   },
+   "GNN": {
+    "hai": 0.2282,
+    "skab": 0.3399,
+    "smartfarm": 0.4066,
+    "wdsevent": 0.1611,
+    "gecco": 0.4712
+   },
+   "TFM": {
+    "hai": 0.2028,
+    "skab": 0.2567,
+    "smartfarm": 0.266,
+    "wdsevent": 0.2512,
+    "gecco": 0.4295
+   },
+   "Trees": {
+    "hai": 0.1863,
+    "skab": 0.5143,
+    "smartfarm": 0.2528,
+    "wdsevent": 0.2296,
+    "gecco": 0.2108
+   },
+   "Zero-label": {
+    "hai": 0.1147,
+    "skab": 0.2765,
+    "smartfarm": 0.261,
+    "wdsevent": 0.1963,
+    "gecco": 0.4196
+   }
+  },
+  "dataset_means": {
+   "hai": 0.1723,
+   "skab": 0.2869,
+   "smartfarm": 0.3588,
+   "wdsevent": 0.2018,
+   "gecco": 0.4134
+  }
+ },
+ "rules": {
+  "n": 40,
+  "better": 27,
+  "mean": 0.022513704894645187,
+  "median": 0.033941634783938815,
+  "by_dataset": {
+   "gecco": {
+    "mean": 0.018956530755729218,
+    "better": 5,
+    "n": 8
+   },
+   "hai": {
+    "mean": 0.0450433052511314,
+    "better": 6,
+    "n": 8
+   },
+   "skab": {
+    "mean": -0.1335703748945406,
+    "better": 2,
+    "n": 8
+   },
+   "smartfarm": {
+    "mean": 0.08706671255495825,
+    "better": 6,
+    "n": 8
+   },
+   "wdsevent": {
+    "mean": 0.09507235080594768,
+    "better": 8,
+    "n": 8
+   }
+  },
+  "by_family": {
+   "Few-label deep": {
+    "mean": 0.09001306038568027,
+    "better": 8,
+    "n": 10
+   },
+   "GNN": {
+    "mean": -0.017733381912639512,
+    "better": 7,
+    "n": 15
+   },
+   "TFM": {
+    "mean": 0.047583545943444674,
+    "better": 8,
+    "n": 10
+   },
+   "Trees": {
+    "mean": -0.04188342776316987,
+    "better": 4,
+    "n": 5
+   }
+  }
+ },
+ "realised": {
+  "hai": {
+   "rule1_median": 0.0177844556754541,
+   "rule1_min": 0.0088785685015708,
+   "rule1_max": 0.038929108045349,
+   "sel_median": 0.014451577653325949,
+   "sel_min": 0.0029504166097527,
+   "sel_max": 0.0254883212675863,
+   "best_median": 0.00800437098757
+  },
+  "skab": {
+   "rule1_median": 0.0795580110497237,
+   "rule1_min": 0.0,
+   "rule1_max": 0.8176795580110497,
+   "sel_median": 0.2889502762430939,
+   "sel_min": 0.1138121546961326,
+   "sel_max": 0.487292817679558,
+   "best_median": 0.1580110497237569
+  },
+  "smartfarm": {
+   "rule1_median": 0.1353007945516458,
+   "rule1_min": 0.0238365493757094,
+   "rule1_max": 0.2133938706015891,
+   "sel_median": 0.0711691259931895,
+   "sel_min": 0.0101399924328414,
+   "sel_max": 0.3175179720015134,
+   "best_median": 0.0745365115399167
+  },
+  "wdsevent": {
+   "rule1_median": 0.0939597315436241,
+   "rule1_min": 0.021476510067114,
+   "rule1_max": 0.5503355704697986,
+   "sel_median": 0.1067114093959731,
+   "sel_min": 0.0268456375838926,
+   "sel_max": 0.3087248322147651,
+   "best_median": 0.0832214765100671
+  },
+  "gecco": {
+   "rule1_median": 0.0144781410003938,
+   "rule1_min": 0.0026519627149796,
+   "rule1_max": 0.2096415911776289,
+   "sel_median": 0.00554549035053165,
+   "sel_min": 0.0037179992122883,
+   "sel_max": 0.0092949980307207,
+   "best_median": 0.0064592359196534
+  }
+ },
+ "stability": {
+  "by_dataset": {
+   "hai": {
+    "sd_f1_sel": 0.0824,
+    "sd_f1_rule1": 0.0402,
+    "sd_la_sel": 0.523,
+    "sd_la_rule1": 0.1995
+   },
+   "skab": {
+    "sd_f1_sel": 0.1296,
+    "sd_f1_rule1": 0.1924,
+    "sd_la_sel": 0.9993,
+    "sd_la_rule1": 1.1802
+   },
+   "smartfarm": {
+    "sd_f1_sel": 0.1497,
+    "sd_f1_rule1": 0.1027,
+    "sd_la_sel": 0.2291,
+    "sd_la_rule1": 0.3845
+   },
+   "wdsevent": {
+    "sd_f1_sel": 0.1956,
+    "sd_f1_rule1": 0.1802,
+    "sd_la_sel": 1.2939,
+    "sd_la_rule1": 0.7874
+   },
+   "gecco": {
+    "sd_f1_sel": 0.1562,
+    "sd_f1_rule1": 0.0878,
+    "sd_la_sel": 0.3881,
+    "sd_la_rule1": 0.2491
+   }
+  },
+  "overall": {
+   "sd_f1_sel": 0.1427,
+   "sd_f1_rule1": 0.1207,
+   "sd_la_sel": 0.6867,
+   "sd_la_rule1": 0.5601
+  },
+  "by_family": {
+   "Few-label deep": {
+    "sd_f1_sel": 0.1637,
+    "sd_f1_rule1": 0.1095,
+    "sd_la_sel": 0.8422,
+    "sd_la_rule1": 0.5862
+   },
+   "GNN": {
+    "sd_f1_sel": 0.1348,
+    "sd_f1_rule1": 0.1453,
+    "sd_la_sel": 0.6304,
+    "sd_la_rule1": 0.6642
+   },
+   "TFM": {
+    "sd_f1_sel": 0.1457,
+    "sd_f1_rule1": 0.1205,
+    "sd_la_sel": 0.6186,
+    "sd_la_rule1": 0.4879
+   },
+   "Trees": {
+    "sd_f1_sel": 0.1183,
+    "sd_f1_rule1": 0.0696,
+    "sd_la_sel": 0.6809,
+    "sd_la_rule1": 0.3403
+   }
+  },
+  "f1_more_stable_rule1": 26,
+  "n": 40
+ },
+ "tradeoff": {
+  "hai": {
+   "f1_0.005": 0.3856,
+   "f1_0.01": 0.3961,
+   "f1_0.02": 0.374,
+   "f1_0.05": 0.3105,
+   "f1_0.1": 0.2365,
+   "rec_0.005": 0.2714,
+   "rec_0.01": 0.3182,
+   "rec_0.02": 0.3532,
+   "rec_0.05": 0.4309,
+   "rec_0.1": 0.5668,
+   "prec_0.005": 0.6841,
+   "prec_0.01": 0.5384,
+   "prec_0.02": 0.4055,
+   "prec_0.05": 0.245,
+   "prec_0.1": 0.1504
+  },
+  "skab": {
+   "f1_0.005": 0.4858,
+   "f1_0.01": 0.485,
+   "f1_0.02": 0.6296,
+   "f1_0.05": 0.6955,
+   "f1_0.1": 0.7649,
+   "rec_0.005": 0.3664,
+   "rec_0.01": 0.3685,
+   "rec_0.02": 0.52,
+   "rec_0.05": 0.6192,
+   "rec_0.1": 0.7318,
+   "prec_0.005": 0.9846,
+   "prec_0.01": 0.919,
+   "prec_0.02": 0.9093,
+   "prec_0.05": 0.863,
+   "prec_0.1": 0.8349
+  },
+  "smartfarm": {
+   "f1_0.005": 0.1689,
+   "f1_0.01": 0.1877,
+   "f1_0.02": 0.2423,
+   "f1_0.05": 0.2759,
+   "f1_0.1": 0.494,
+   "rec_0.005": 0.1388,
+   "rec_0.01": 0.1647,
+   "rec_0.02": 0.2437,
+   "rec_0.05": 0.3189,
+   "rec_0.1": 0.6905,
+   "prec_0.005": 0.389,
+   "prec_0.01": 0.3668,
+   "prec_0.02": 0.3384,
+   "prec_0.05": 0.2768,
+   "prec_0.1": 0.3941
+  },
+  "wdsevent": {
+   "f1_0.005": 0.6397,
+   "f1_0.01": 0.633,
+   "f1_0.02": 0.6659,
+   "f1_0.05": 0.6762,
+   "f1_0.1": 0.6573,
+   "rec_0.005": 0.4989,
+   "rec_0.01": 0.5077,
+   "rec_0.02": 0.5714,
+   "rec_0.05": 0.663,
+   "rec_0.1": 0.7348,
+   "prec_0.005": 0.9846,
+   "prec_0.01": 0.9029,
+   "prec_0.02": 0.8531,
+   "prec_0.05": 0.7148,
+   "prec_0.1": 0.6094
+  },
+  "gecco": {
+   "f1_0.005": 0.5191,
+   "f1_0.01": 0.544,
+   "f1_0.02": 0.4916,
+   "f1_0.05": 0.3186,
+   "f1_0.1": 0.199,
+   "rec_0.005": 0.5591,
+   "rec_0.01": 0.7298,
+   "rec_0.02": 0.8687,
+   "rec_0.05": 0.9255,
+   "rec_0.1": 0.9426,
+   "prec_0.005": 0.5385,
+   "prec_0.01": 0.456,
+   "prec_0.02": 0.3502,
+   "prec_0.05": 0.1987,
+   "prec_0.1": 0.1155
+  }
+ },
+ "dataset_table": {
+  "hai": {
+   "f1_sel": 0.3412,
+   "f1_rule1": 0.369,
+   "f1_0.01": 0.3961,
+   "f1_best": 0.4209,
+   "regret_sel": 0.0797,
+   "regret_rule1": 0.052,
+   "span": 0.1723,
+   "a_sel": 0.0203,
+   "a_rule1": 0.0216,
+   "a_best": 0.011
+  },
+  "skab": {
+   "f1_sel": 0.632,
+   "f1_rule1": 0.5498,
+   "f1_0.01": 0.485,
+   "f1_best": 0.8923,
+   "regret_sel": 0.2603,
+   "regret_rule1": 0.3425,
+   "span": 0.2869,
+   "a_sel": 0.2697,
+   "a_rule1": 0.1377,
+   "a_best": 0.2388
+  },
+  "smartfarm": {
+   "f1_sel": 0.4105,
+   "f1_rule1": 0.4641,
+   "f1_0.01": 0.1877,
+   "f1_best": 0.5756,
+   "regret_sel": 0.1651,
+   "regret_rule1": 0.1115,
+   "span": 0.3588,
+   "a_sel": 0.0904,
+   "a_rule1": 0.1278,
+   "a_best": 0.1023
+  },
+  "wdsevent": {
+   "f1_sel": 0.6377,
+   "f1_rule1": 0.6962,
+   "f1_0.01": 0.633,
+   "f1_best": 0.8265,
+   "regret_sel": 0.1888,
+   "regret_rule1": 0.1303,
+   "span": 0.2018,
+   "a_sel": 0.1681,
+   "a_rule1": 0.1342,
+   "a_best": 0.1092
+  },
+  "gecco": {
+   "f1_sel": 0.469,
+   "f1_rule1": 0.4807,
+   "f1_0.01": 0.544,
+   "f1_best": 0.6305,
+   "regret_sel": 0.1615,
+   "regret_rule1": 0.1498,
+   "span": 0.4134,
+   "a_sel": 0.0075,
+   "a_rule1": 0.0306,
+   "a_best": 0.008
+  }
+ },
+ "clean": {
+  "loss_1pct_rule_13": {
+   "dataset": 0.36753090300166985,
+   "detector": 0.060621537696231756,
+   "family": 0.0242117934295129,
+   "interaction": 0.5718475593020984,
+   "friedman_detectors_p": 0.925722806602734,
+   "friedman_families_p": 0.5511539551195802,
+   "dataset_means": {
+    "hai": 0.052,
+    "skab": 0.3425,
+    "smartfarm": 0.1115,
+    "wdsevent": 0.1303,
+    "gecco": 0.1498
+   },
+   "family_means": {
+    "Few-label deep": 0.1187,
+    "GNN": 0.1546,
+    "TFM": 0.1316,
+    "Trees": 0.2071,
+    "Zero-label": 0.1744
+   }
+  },
+  "loss_val_rule_8": {
+   "dataset": 0.2398528417765108,
+   "detector": 0.12804798964984,
+   "family": 0.08578495936898174,
+   "interaction": 0.6320991685736492,
+   "friedman_detectors_p": 0.4428934041543757,
+   "friedman_families_p": 0.24066188520961498,
+   "dataset_means": {
+    "hai": 0.0851,
+    "skab": 0.1618,
+    "smartfarm": 0.1912,
+    "wdsevent": 0.2295,
+    "gecco": 0.1772
+   },
+   "family_means": {
+    "Few-label deep": 0.2088,
+    "GNN": 0.1369,
+    "TFM": 0.1792,
+    "Trees": 0.1652
+   }
+  },
+  "span_13": {
+   "dataset": 0.36032252345972227,
+   "detector": 0.10850452798294209,
+   "family": 0.041156953961433755,
+   "interaction": 0.5311729485573357,
+   "friedman_detectors_p": 0.42888714879767054,
+   "friedman_families_p": 0.4510414901436538,
+   "dataset_means": {
+    "hai": 0.1723,
+    "skab": 0.2869,
+    "smartfarm": 0.3588,
+    "wdsevent": 0.2018,
+    "gecco": 0.4134
+   },
+   "family_means": {
+    "Few-label deep": 0.3263,
+    "GNN": 0.3214,
+    "TFM": 0.2812,
+    "Trees": 0.2788,
+    "Zero-label": 0.2536
+   }
+  }
+ }
+}

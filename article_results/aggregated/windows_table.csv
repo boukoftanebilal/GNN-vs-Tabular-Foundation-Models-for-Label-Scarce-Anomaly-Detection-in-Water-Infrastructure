@@ -1,0 +1,14 @@
+dataset,role,windows,positive,ambiguous,negative,events
+hai,normal,19050,0,0,19050,0
+hai,pool,1785,99,24,1662,14
+hai,eval,7665,280,64,7321,38
+skab,normal,317,0,0,317,0
+skab,pool,324,188,19,117,14
+skab,eval,494,291,22,181,20
+smartfarm,pool,2625,174,105,2346,10
+smartfarm,eval,3119,368,108,2643,17
+wdsevent,normal,309,0,0,309,0
+wdsevent,pool,165,39,5,121,4
+wdsevent,eval,225,63,13,149,7
+gecco,pool,10305,123,187,9995,15
+gecco,eval,12940,176,69,12695,36

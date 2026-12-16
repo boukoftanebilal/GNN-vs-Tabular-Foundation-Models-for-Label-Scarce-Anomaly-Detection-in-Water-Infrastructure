@@ -1,0 +1,256 @@
+dataset,model,cls,hit
+gecco,always_on,large (> 20 SD),1.0
+gecco,always_on,moderate (2-20 SD),1.0
+gecco,always_on,subtle (< 2 SD),1.0
+gecco,chronos,large (> 20 SD),1.0
+gecco,chronos,moderate (2-20 SD),1.0
+gecco,chronos,subtle (< 2 SD),1.0
+gecco,deepsad,large (> 20 SD),1.0
+gecco,deepsad,moderate (2-20 SD),0.7238095238095238
+gecco,deepsad,subtle (< 2 SD),1.0
+gecco,devnet,large (> 20 SD),1.0
+gecco,devnet,moderate (2-20 SD),0.21904761904761905
+gecco,devnet,subtle (< 2 SD),0.47692307692307695
+gecco,gdn,large (> 20 SD),1.0
+gecco,gdn,moderate (2-20 SD),1.0
+gecco,gdn,subtle (< 2 SD),1.0
+gecco,gnn_corr,large (> 20 SD),1.0
+gecco,gnn_corr,moderate (2-20 SD),0.42857142857142855
+gecco,gnn_corr,subtle (< 2 SD),0.676923076923077
+gecco,gnn_none,large (> 20 SD),1.0
+gecco,gnn_none,moderate (2-20 SD),0.6095238095238096
+gecco,gnn_none,subtle (< 2 SD),0.3076923076923077
+gecco,gnn_process,large (> 20 SD),1.0
+gecco,gnn_process,moderate (2-20 SD),0.6666666666666666
+gecco,gnn_process,subtle (< 2 SD),0.7538461538461538
+gecco,gnn_process5,large (> 20 SD),1.0
+gecco,gnn_process5,moderate (2-20 SD),0.5714285714285714
+gecco,gnn_process5,subtle (< 2 SD),0.8
+gecco,hgb,large (> 20 SD),1.0
+gecco,hgb,moderate (2-20 SD),0.02857142857142857
+gecco,hgb,subtle (< 2 SD),0.046153846153846156
+gecco,hgb_node,large (> 20 SD),1.0
+gecco,hgb_node,moderate (2-20 SD),0.02857142857142857
+gecco,hgb_node,subtle (< 2 SD),0.0
+gecco,iforest,large (> 20 SD),1.0
+gecco,iforest,moderate (2-20 SD),0.2698412698412698
+gecco,iforest,subtle (< 2 SD),0.15384615384615385
+gecco,pca_spe,large (> 20 SD),1.0
+gecco,pca_spe,moderate (2-20 SD),1.0
+gecco,pca_spe,subtle (< 2 SD),1.0
+gecco,tabicl,large (> 20 SD),1.0
+gecco,tabicl,moderate (2-20 SD),0.22857142857142856
+gecco,tabicl,subtle (< 2 SD),0.3076923076923077
+gecco,tabpfn_v1,large (> 20 SD),1.0
+gecco,tabpfn_v1,moderate (2-20 SD),0.44761904761904764
+gecco,tabpfn_v1,subtle (< 2 SD),0.6307692307692307
+gecco,tabpfn_v1_node,large (> 20 SD),1.0
+gecco,tabpfn_v1_node,moderate (2-20 SD),0.6
+gecco,tabpfn_v1_node,subtle (< 2 SD),0.8461538461538461
+gecco,usad,large (> 20 SD),1.0
+gecco,usad,moderate (2-20 SD),0.6984126984126984
+gecco,usad,subtle (< 2 SD),0.0
+hai,always_on,P1,1.0
+hai,always_on,P2,1.0
+hai,always_on,P3,1.0
+hai,always_on,P4,1.0
+hai,chronos,P1,0.2
+hai,chronos,P2,0.4
+hai,chronos,P3,0.5
+hai,chronos,P4,0.0
+hai,deepsad,P1,0.3333333333333333
+hai,deepsad,P2,0.36
+hai,deepsad,P3,0.0
+hai,deepsad,P4,0.2
+hai,devnet,P1,0.37333333333333335
+hai,devnet,P2,0.2
+hai,devnet,P3,0.0
+hai,devnet,P4,0.2
+hai,gdn,P1,0.2222222222222222
+hai,gdn,P2,0.2
+hai,gdn,P3,0.16666666666666666
+hai,gdn,P4,0.3333333333333333
+hai,gnn_corr,P1,0.3933333333333333
+hai,gnn_corr,P2,0.4
+hai,gnn_corr,P3,0.0
+hai,gnn_corr,P4,0.4
+hai,gnn_none,P1,0.4
+hai,gnn_none,P2,0.44
+hai,gnn_none,P3,0.2
+hai,gnn_none,P4,0.4
+hai,gnn_process,P1,0.36666666666666664
+hai,gnn_process,P2,0.44
+hai,gnn_process,P3,0.1
+hai,gnn_process,P4,0.2
+hai,gnn_process5,P1,0.36
+hai,gnn_process5,P2,0.4
+hai,gnn_process5,P3,0.1
+hai,gnn_process5,P4,0.0
+hai,hgb,P1,0.2733333333333333
+hai,hgb,P2,0.16
+hai,hgb,P3,0.0
+hai,hgb,P4,0.0
+hai,hgb_node,P1,0.2866666666666667
+hai,hgb_node,P2,0.16
+hai,hgb_node,P3,0.0
+hai,hgb_node,P4,0.0
+hai,iforest,P1,0.32222222222222224
+hai,iforest,P2,0.4
+hai,iforest,P3,0.0
+hai,iforest,P4,1.0
+hai,pca_spe,P1,0.36666666666666664
+hai,pca_spe,P2,0.8
+hai,pca_spe,P3,0.0
+hai,pca_spe,P4,1.0
+hai,tabicl,P1,0.26
+hai,tabicl,P2,0.04
+hai,tabicl,P3,0.0
+hai,tabicl,P4,0.0
+hai,tabpfn_v1,P1,0.4066666666666667
+hai,tabpfn_v1,P2,0.28
+hai,tabpfn_v1,P3,0.1
+hai,tabpfn_v1,P4,0.2
+hai,tabpfn_v1_node,P1,0.37333333333333335
+hai,tabpfn_v1_node,P2,0.4
+hai,tabpfn_v1_node,P3,0.1
+hai,tabpfn_v1_node,P4,0.4
+hai,usad,P1,0.18888888888888888
+hai,usad,P2,0.2
+hai,usad,P3,0.5
+hai,usad,P4,0.3333333333333333
+skab,always_on,valve closing (inlet),1.0
+skab,always_on,valve closing (outlet),1.0
+skab,chronos,valve closing (inlet),0.1875
+skab,chronos,valve closing (outlet),0.0
+skab,deepsad,valve closing (inlet),0.625
+skab,deepsad,valve closing (outlet),0.5
+skab,devnet,valve closing (inlet),0.9375
+skab,devnet,valve closing (outlet),0.95
+skab,gdn,valve closing (inlet),0.4375
+skab,gdn,valve closing (outlet),0.5833333333333334
+skab,gnn_corr,valve closing (inlet),0.675
+skab,gnn_corr,valve closing (outlet),0.75
+skab,gnn_none,valve closing (inlet),0.8125
+skab,gnn_none,valve closing (outlet),0.8
+skab,gnn_process,valve closing (inlet),0.6625
+skab,gnn_process,valve closing (outlet),0.8
+skab,gnn_process5,valve closing (inlet),0.625
+skab,gnn_process5,valve closing (outlet),0.6
+skab,hgb,valve closing (inlet),0.5875
+skab,hgb,valve closing (outlet),0.45
+skab,hgb_node,valve closing (inlet),0.475
+skab,hgb_node,valve closing (outlet),0.3
+skab,iforest,valve closing (inlet),1.0
+skab,iforest,valve closing (outlet),1.0
+skab,pca_spe,valve closing (inlet),0.0
+skab,pca_spe,valve closing (outlet),0.0
+skab,tabicl,valve closing (inlet),0.9125
+skab,tabicl,valve closing (outlet),0.9
+skab,tabpfn_v1,valve closing (inlet),1.0
+skab,tabpfn_v1,valve closing (outlet),1.0
+skab,tabpfn_v1_node,valve closing (inlet),0.9875
+skab,tabpfn_v1_node,valve closing (outlet),0.95
+skab,usad,valve closing (inlet),0.5833333333333334
+skab,usad,valve closing (outlet),0.5
+smartfarm,always_on,actuator switching,1.0
+smartfarm,always_on,injected value,1.0
+smartfarm,always_on,no measurable shift,1.0
+smartfarm,chronos,actuator switching,1.0
+smartfarm,chronos,injected value,0.7142857142857143
+smartfarm,chronos,no measurable shift,1.0
+smartfarm,deepsad,actuator switching,0.525
+smartfarm,deepsad,injected value,0.6
+smartfarm,deepsad,no measurable shift,0.3
+smartfarm,devnet,actuator switching,0.35
+smartfarm,devnet,injected value,0.37142857142857144
+smartfarm,devnet,no measurable shift,0.3
+smartfarm,gdn,actuator switching,0.4583333333333333
+smartfarm,gdn,injected value,0.8095238095238095
+smartfarm,gdn,no measurable shift,0.3333333333333333
+smartfarm,gnn_corr,actuator switching,0.425
+smartfarm,gnn_corr,injected value,0.37142857142857144
+smartfarm,gnn_corr,no measurable shift,0.2
+smartfarm,gnn_none,actuator switching,0.55
+smartfarm,gnn_none,injected value,0.9428571428571428
+smartfarm,gnn_none,no measurable shift,0.1
+smartfarm,gnn_process,actuator switching,0.3
+smartfarm,gnn_process,injected value,0.9428571428571428
+smartfarm,gnn_process,no measurable shift,0.2
+smartfarm,gnn_process5,actuator switching,0.4
+smartfarm,gnn_process5,injected value,0.8285714285714286
+smartfarm,gnn_process5,no measurable shift,0.1
+smartfarm,hgb,actuator switching,0.55
+smartfarm,hgb,injected value,0.4857142857142857
+smartfarm,hgb,no measurable shift,0.7
+smartfarm,hgb_node,actuator switching,0.6
+smartfarm,hgb_node,injected value,0.5142857142857142
+smartfarm,hgb_node,no measurable shift,0.7
+smartfarm,iforest,actuator switching,0.5416666666666666
+smartfarm,iforest,injected value,0.42857142857142855
+smartfarm,iforest,no measurable shift,0.0
+smartfarm,pca_spe,actuator switching,1.0
+smartfarm,pca_spe,injected value,1.0
+smartfarm,pca_spe,no measurable shift,1.0
+smartfarm,tabicl,actuator switching,0.325
+smartfarm,tabicl,injected value,0.05714285714285714
+smartfarm,tabicl,no measurable shift,0.5
+smartfarm,tabpfn_v1,actuator switching,0.95
+smartfarm,tabpfn_v1,injected value,0.9142857142857143
+smartfarm,tabpfn_v1,no measurable shift,0.5
+smartfarm,tabpfn_v1_node,actuator switching,0.95
+smartfarm,tabpfn_v1_node,injected value,0.9714285714285714
+smartfarm,tabpfn_v1_node,no measurable shift,0.7
+smartfarm,usad,actuator switching,0.2916666666666667
+smartfarm,usad,injected value,0.3333333333333333
+smartfarm,usad,no measurable shift,0.16666666666666666
+wdsevent,always_on,cyberattack,1.0
+wdsevent,always_on,leak,1.0
+wdsevent,always_on,sensor failure,1.0
+wdsevent,chronos,cyberattack,1.0
+wdsevent,chronos,leak,0.5
+wdsevent,chronos,sensor failure,1.0
+wdsevent,deepsad,cyberattack,1.0
+wdsevent,deepsad,leak,0.2
+wdsevent,deepsad,sensor failure,0.4666666666666667
+wdsevent,devnet,cyberattack,1.0
+wdsevent,devnet,leak,0.9
+wdsevent,devnet,sensor failure,0.6
+wdsevent,gdn,cyberattack,1.0
+wdsevent,gdn,leak,1.0
+wdsevent,gdn,sensor failure,1.0
+wdsevent,gnn_corr,cyberattack,0.8
+wdsevent,gnn_corr,leak,0.4
+wdsevent,gnn_corr,sensor failure,0.9333333333333333
+wdsevent,gnn_none,cyberattack,0.5
+wdsevent,gnn_none,leak,0.7
+wdsevent,gnn_none,sensor failure,0.13333333333333333
+wdsevent,gnn_process,cyberattack,0.8
+wdsevent,gnn_process,leak,0.2
+wdsevent,gnn_process,sensor failure,0.6
+wdsevent,gnn_process5,cyberattack,1.0
+wdsevent,gnn_process5,leak,0.6
+wdsevent,gnn_process5,sensor failure,0.9333333333333333
+wdsevent,hgb,cyberattack,1.0
+wdsevent,hgb,leak,1.0
+wdsevent,hgb,sensor failure,0.8666666666666667
+wdsevent,hgb_node,cyberattack,1.0
+wdsevent,hgb_node,leak,1.0
+wdsevent,hgb_node,sensor failure,0.8666666666666667
+wdsevent,iforest,cyberattack,1.0
+wdsevent,iforest,leak,1.0
+wdsevent,iforest,sensor failure,0.4444444444444444
+wdsevent,pca_spe,cyberattack,1.0
+wdsevent,pca_spe,leak,1.0
+wdsevent,pca_spe,sensor failure,1.0
+wdsevent,tabicl,cyberattack,1.0
+wdsevent,tabicl,leak,1.0
+wdsevent,tabicl,sensor failure,0.8666666666666667
+wdsevent,tabpfn_v1,cyberattack,0.8
+wdsevent,tabpfn_v1,leak,0.6
+wdsevent,tabpfn_v1,sensor failure,0.4666666666666667
+wdsevent,tabpfn_v1_node,cyberattack,1.0
+wdsevent,tabpfn_v1_node,leak,0.7
+wdsevent,tabpfn_v1_node,sensor failure,0.8666666666666667
+wdsevent,usad,cyberattack,1.0
+wdsevent,usad,leak,0.0
+wdsevent,usad,sensor failure,0.6666666666666666

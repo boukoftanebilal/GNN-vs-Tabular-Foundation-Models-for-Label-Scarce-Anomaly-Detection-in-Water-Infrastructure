@@ -1,0 +1,1169 @@
+{
+ "r1_": {
+  "several sensors vs none or one | TFM": {
+   "diff": 0.24532902350201116,
+   "lo": 0.16507859673507896,
+   "hi": 0.321885491404164,
+   "p": 9.999000099990002e-05,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | TFM": {
+   "diff": 0.05155733609063425,
+   "lo": -0.06951759750525478,
+   "hi": 0.16577450822366344,
+   "p": 0.40755924407559246,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | TFM": {
+   "diff": 0.15656913925176402,
+   "lo": 0.02429197689345314,
+   "hi": 0.28712812659937753,
+   "p": 0.030396960303969604,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | TFM": {
+   "diff": 0.1251262334999359,
+   "lo": -0.023486623734461115,
+   "hi": 0.26347581058567215,
+   "p": 0.09919008099190081,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | GNN, process graph": {
+   "diff": 0.2017030875614466,
+   "lo": 0.10703233142273388,
+   "hi": 0.29260225105991355,
+   "p": 0.0012998700129987,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | GNN, process graph": {
+   "diff": 0.14764834299120583,
+   "lo": 0.036901716759186604,
+   "hi": 0.24571184183911446,
+   "p": 0.007099290070992901,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | GNN, process graph": {
+   "diff": 0.15006406738989986,
+   "lo": 0.027373601986793856,
+   "hi": 0.26419769102334983,
+   "p": 0.029097090290970903,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | GNN, process graph": {
+   "diff": 0.05503203895937448,
+   "lo": -0.0798552159425863,
+   "hi": 0.1888340381904395,
+   "p": 0.4804519548045195,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | GNN, no graph": {
+   "diff": 0.25786683211296213,
+   "lo": 0.164434120971621,
+   "hi": 0.3393956693110525,
+   "p": 0.00039996000399960006,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | GNN, no graph": {
+   "diff": 0.28934322142444135,
+   "lo": 0.1719629401185294,
+   "hi": 0.401674070176104,
+   "p": 9.999000099990002e-05,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | GNN, no graph": {
+   "diff": 0.1570348779648787,
+   "lo": 0.013945133277958165,
+   "hi": 0.2980578498493963,
+   "p": 0.043195680431956804,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | GNN, no graph": {
+   "diff": 0.060248622324746884,
+   "lo": -0.07847055619633474,
+   "hi": 0.19369257016532102,
+   "p": 0.45165483451654836,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | Gradient boosting": {
+   "diff": 0.27822992716491174,
+   "lo": 0.14743377549451467,
+   "hi": 0.4013390407651631,
+   "p": 9.999000099990002e-05,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | Gradient boosting": {
+   "diff": 0.08253714937398489,
+   "lo": -0.05145217032654454,
+   "hi": 0.21967069457835056,
+   "p": 0.23547645235476453,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | Gradient boosting": {
+   "diff": 0.23627917474221183,
+   "lo": 0.09286597070150268,
+   "hi": 0.37407270675493137,
+   "p": 0.0015998400159984002,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | Gradient boosting": {
+   "diff": 0.1480962450339613,
+   "lo": 0.011095780469050342,
+   "hi": 0.28329546328335264,
+   "p": 0.050294970502949704,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | DevNet, Deep SAD": {
+   "diff": 0.21085928893088338,
+   "lo": 0.11640617325212908,
+   "hi": 0.3068712965429393,
+   "p": 0.0008999100089991,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | DevNet, Deep SAD": {
+   "diff": 0.05620370259475062,
+   "lo": -0.05985646265700283,
+   "hi": 0.1675051454037111,
+   "p": 0.38106189381061895,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | DevNet, Deep SAD": {
+   "diff": 0.21228294193158648,
+   "lo": 0.09013269526038914,
+   "hi": 0.33036314761677027,
+   "p": 0.0024997500249975004,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | DevNet, Deep SAD": {
+   "diff": 0.11951268742791227,
+   "lo": -0.010806412597718777,
+   "hi": 0.24173492566961427,
+   "p": 0.0892910708929107,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | Zero-label": {
+   "diff": 0.21907803053881483,
+   "lo": 0.14116977198951525,
+   "hi": 0.2918296958943954,
+   "p": 9.999000099990002e-05,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | Zero-label": {
+   "diff": 0.2012290194392822,
+   "lo": 0.11702165558046262,
+   "hi": 0.27818156021160595,
+   "p": 9.999000099990002e-05,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | Zero-label": {
+   "diff": 0.23107104522025607,
+   "lo": 0.1462440301095477,
+   "hi": 0.3204873427191444,
+   "p": 9.999000099990002e-05,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | Zero-label": {
+   "diff": 0.16323614848989704,
+   "lo": 0.06477762292280746,
+   "hi": 0.2674809101200393,
+   "p": 0.006399360063993601,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | All 13": {
+   "diff": 0.2258455023266685,
+   "lo": 0.16124754723404103,
+   "hi": 0.29102630803364166,
+   "p": 9.999000099990002e-05,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | All 13": {
+   "diff": 0.1455118228815614,
+   "lo": 0.055060129099882726,
+   "hi": 0.23140001279731867,
+   "p": 0.001999800019998,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | All 13": {
+   "diff": 0.19814318116349378,
+   "lo": 0.10999754964887115,
+   "hi": 0.2916167030240995,
+   "p": 0.00019998000199980003,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | All 13": {
+   "diff": 0.125415257773966,
+   "lo": 0.01954864499847208,
+   "hi": 0.23574892587334922,
+   "p": 0.035596440355964404,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  }
+ },
+ "r5_": {
+  "several sensors vs none or one | TFM": {
+   "diff": 0.13411393959497678,
+   "lo": 0.07856915274482998,
+   "hi": 0.1921307026339244,
+   "p": 0.004399560043995601,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | TFM": {
+   "diff": 0.0770816990137192,
+   "lo": -0.016965330466911375,
+   "hi": 0.16709242938242172,
+   "p": 0.14288571142885712,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | TFM": {
+   "diff": 0.11106493996828512,
+   "lo": -0.004729691157592694,
+   "hi": 0.22575015857434116,
+   "p": 0.07529247075292471,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | TFM": {
+   "diff": 0.027350057670126923,
+   "lo": -0.10953799019607839,
+   "hi": 0.15617488465974624,
+   "p": 0.704929507049295,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | GNN, process graph": {
+   "diff": 0.1325611213118953,
+   "lo": 0.009714778404716474,
+   "hi": 0.24778993994195242,
+   "p": 0.060193980601939805,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | GNN, process graph": {
+   "diff": 0.10729254204651087,
+   "lo": 0.003385815369956784,
+   "hi": 0.19503885937964727,
+   "p": 0.061193880611938804,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | GNN, process graph": {
+   "diff": 0.14378652034198358,
+   "lo": 0.0166122890919312,
+   "hi": 0.2709459013986425,
+   "p": 0.0387961203879612,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | GNN, process graph": {
+   "diff": -0.03437652185057036,
+   "lo": -0.17213379469434836,
+   "hi": 0.10485153146225805,
+   "p": 0.6715328467153284,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | GNN, no graph": {
+   "diff": 0.176275280447107,
+   "lo": 0.06484108386310398,
+   "hi": 0.2845341773086162,
+   "p": 0.006399360063993601,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | GNN, no graph": {
+   "diff": 0.1155271840997419,
+   "lo": 0.01864858818073361,
+   "hi": 0.20637920273813826,
+   "p": 0.05319468053194681,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | GNN, no graph": {
+   "diff": 0.07356686551385636,
+   "lo": -0.05725173299101415,
+   "hi": 0.20022393591582976,
+   "p": 0.31396860313968605,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | GNN, no graph": {
+   "diff": -0.06907151095732414,
+   "lo": -0.20515481225169807,
+   "hi": 0.07152292387543259,
+   "p": 0.38076192380761925,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | Gradient boosting": {
+   "diff": 0.20473788638262322,
+   "lo": 0.06879560207522671,
+   "hi": 0.34129678470537606,
+   "p": 0.0030996900309969004,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | Gradient boosting": {
+   "diff": -0.09202212494485734,
+   "lo": -0.23475655125126507,
+   "hi": 0.04459240318340514,
+   "p": 0.2465753424657534,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | Gradient boosting": {
+   "diff": 0.17156439880188276,
+   "lo": 0.011243085235805928,
+   "hi": 0.3293320899091345,
+   "p": 0.045995400459954004,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | Gradient boosting": {
+   "diff": 0.09218954248366018,
+   "lo": -0.05391807638087916,
+   "hi": 0.23801827822632327,
+   "p": 0.26107389261073893,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | DevNet, Deep SAD": {
+   "diff": 0.16595260656096564,
+   "lo": 0.08534626158477747,
+   "hi": 0.24807974209885977,
+   "p": 0.0007999200079992001,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | DevNet, Deep SAD": {
+   "diff": 0.09533263269677213,
+   "lo": -0.0031340457303420818,
+   "hi": 0.1825654958783541,
+   "p": 0.06619338066193381,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | DevNet, Deep SAD": {
+   "diff": 0.16066840343326033,
+   "lo": 0.05286042773121229,
+   "hi": 0.26362800095648015,
+   "p": 0.0091990800919908,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | DevNet, Deep SAD": {
+   "diff": 0.03951460976547476,
+   "lo": -0.0856549644367551,
+   "hi": 0.16306319684736648,
+   "p": 0.567943205679432,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | Zero-label": {
+   "diff": 0.20765784385701833,
+   "lo": 0.1320041213774186,
+   "hi": 0.2807833979693242,
+   "p": 9.999000099990002e-05,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | Zero-label": {
+   "diff": 0.2322073190016672,
+   "lo": 0.15322509285818686,
+   "hi": 0.30057060335586944,
+   "p": 9.999000099990002e-05,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | Zero-label": {
+   "diff": 0.21930847044280555,
+   "lo": 0.1263612626936383,
+   "hi": 0.3073133633142317,
+   "p": 0.00019998000199980003,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | Zero-label": {
+   "diff": 0.0986770045708916,
+   "lo": -0.012442949293007011,
+   "hi": 0.21091510743731037,
+   "p": 0.11868813118688132,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | All 13": {
+   "diff": 0.17501247338450637,
+   "lo": 0.10455893609243071,
+   "hi": 0.24352912091157708,
+   "p": 9.999000099990002e-05,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | All 13": {
+   "diff": 0.13451033178323862,
+   "lo": 0.04957465466646348,
+   "hi": 0.20779062624687913,
+   "p": 0.0015998400159984002,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | All 13": {
+   "diff": 0.16186982920396795,
+   "lo": 0.06816546519335158,
+   "hi": 0.24938926826471566,
+   "p": 0.000999900009999,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | All 13": {
+   "diff": 0.04769337565762023,
+   "lo": -0.05470832429670379,
+   "hi": 0.1564107476743002,
+   "p": 0.42045795420457954,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  }
+ },
+ "d_": {
+  "several sensors vs none or one | TFM": {
+   "diff": 0.03559454996178252,
+   "lo": 0.022748621277058286,
+   "hi": 0.04982382301311126,
+   "p": 0.0332966703329667,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | TFM": {
+   "diff": 0.03507346620703741,
+   "lo": 0.00736819015075377,
+   "hi": 0.06406670614308181,
+   "p": 0.10678932106789321,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | TFM": {
+   "diff": 0.053325568289791556,
+   "lo": 0.009639938914001825,
+   "hi": 0.09798609307641706,
+   "p": 0.0332966703329667,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | TFM": {
+   "diff": 0.0017939521840742286,
+   "lo": -0.051405913185612474,
+   "hi": 0.054193231541036606,
+   "p": 0.9479052094790521,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | GNN, process graph": {
+   "diff": 0.03933758986631895,
+   "lo": 0.012273741606430877,
+   "hi": 0.0672773410633585,
+   "p": 0.0240975902409759,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | GNN, process graph": {
+   "diff": 0.027630739282053222,
+   "lo": 0.008792754262920933,
+   "hi": 0.0454164777558108,
+   "p": 0.0714928507149285,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | GNN, process graph": {
+   "diff": 0.036178828920832656,
+   "lo": 0.00021618743475497752,
+   "hi": 0.07281723728620705,
+   "p": 0.0537946205379462,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | GNN, process graph": {
+   "diff": -0.00019534094694775942,
+   "lo": -0.03796480446423543,
+   "hi": 0.038991676336231094,
+   "p": 0.9925007499250075,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | GNN, no graph": {
+   "diff": 0.03085365474765739,
+   "lo": 0.003489833573709127,
+   "hi": 0.05965461884422169,
+   "p": 0.0496950304969503,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | GNN, no graph": {
+   "diff": 0.025126550404381578,
+   "lo": 0.01014517608024527,
+   "hi": 0.039792079032304695,
+   "p": 0.024697530246975304,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | GNN, no graph": {
+   "diff": 0.014482824532498408,
+   "lo": -0.011351522729774369,
+   "hi": 0.04336937242897134,
+   "p": 0.28157184281571845,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | GNN, no graph": {
+   "diff": 0.0004051363292179621,
+   "lo": -0.02426011166682883,
+   "hi": 0.025623716873447326,
+   "p": 0.9778022197780222,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | Gradient boosting": {
+   "diff": 0.0469150133478359,
+   "lo": -0.002812595329327986,
+   "hi": 0.09164096594435248,
+   "p": 0.052894710528947106,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | Gradient boosting": {
+   "diff": -0.00946385824202229,
+   "lo": -0.05538728595860951,
+   "hi": 0.03279863812706168,
+   "p": 0.7498250174982501,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | Gradient boosting": {
+   "diff": 0.05556053909136742,
+   "lo": -0.0079579877702026,
+   "hi": 0.12057763991588527,
+   "p": 0.09509049095090491,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | Gradient boosting": {
+   "diff": 0.03247484840581364,
+   "lo": -0.03367347009798579,
+   "hi": 0.09642318565554649,
+   "p": 0.34106589341065896,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | DevNet, Deep SAD": {
+   "diff": 0.03578296191526411,
+   "lo": 0.022481356032985685,
+   "hi": 0.049712047063002154,
+   "p": 0.006799320067993201,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | DevNet, Deep SAD": {
+   "diff": 0.01860863195381887,
+   "lo": -0.010840582244628309,
+   "hi": 0.043859076755277907,
+   "p": 0.2343765623437656,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | DevNet, Deep SAD": {
+   "diff": 0.057733038952220775,
+   "lo": 0.02744292284797472,
+   "hi": 0.08860115367927315,
+   "p": 0.0014998500149985001,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | DevNet, Deep SAD": {
+   "diff": 0.029292229450571552,
+   "lo": -0.006771276441501927,
+   "hi": 0.06573103417983887,
+   "p": 0.14428557144285573,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | Zero-label": {
+   "diff": 0.05680909149482875,
+   "lo": 0.03354399845018772,
+   "hi": 0.08047053534662162,
+   "p": 0.00019998000199980003,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | Zero-label": {
+   "diff": 0.06723773791760963,
+   "lo": 0.04098633768555618,
+   "hi": 0.0920985873520423,
+   "p": 0.00019998000199980003,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | Zero-label": {
+   "diff": 0.08201072032243661,
+   "lo": 0.05065374481455361,
+   "hi": 0.11225309316537006,
+   "p": 9.999000099990002e-05,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | Zero-label": {
+   "diff": 0.03870492624905761,
+   "lo": -0.0019549901596666412,
+   "hi": 0.07866484739097328,
+   "p": 0.07849215078492151,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "several sensors vs none or one | All 13": {
+   "diff": 0.04379343060614078,
+   "lo": 0.027175691585534106,
+   "hi": 0.06062513991242341,
+   "p": 0.0010998900109989002,
+   "n_a": 30,
+   "n_b": 88,
+   "datasets": [
+    "HAI 23.05",
+    "SKAB",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  },
+  "at least one sensor vs none | All 13": {
+   "diff": 0.03935081906927845,
+   "lo": 0.01744199223030958,
+   "hi": 0.059661146835793336,
+   "p": 0.0045995400459954,
+   "n_a": 47,
+   "n_b": 44,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "relation disrupted vs not | All 13": {
+   "diff": 0.05863511429166346,
+   "lo": 0.030910635938235575,
+   "hi": 0.08639443010122025,
+   "p": 0.00019998000199980003,
+   "n_a": 41,
+   "n_b": 50,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "GECCO 2018"
+   ]
+  },
+  "seen vs unseen channel | All 13": {
+   "diff": 0.02262824955777594,
+   "lo": -0.011226840255191687,
+   "hi": 0.05587506024576705,
+   "p": 0.22307769223077692,
+   "n_a": 30,
+   "n_b": 68,
+   "datasets": [
+    "HAI 23.05",
+    "Smart-Farm-IDS",
+    "WDSEventDB",
+    "GECCO 2018"
+   ]
+  }
+ },
+ "holm_r1_all13": {
+  "several sensors vs none or one": 0.00039996000399960006,
+  "at least one sensor vs none": 0.003999600039996,
+  "relation disrupted vs not": 0.0005999400059994001,
+  "seen vs unseen channel": 0.035596440355964404
+ }
+}
