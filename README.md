@@ -14,6 +14,10 @@ The article can be checked at two levels:
 2. **From the raw datasets.** The workflow `.github/workflows/v05.yml` runs every experiment on GitHub Actions; the same
    jobs can be run by hand.
 
+**On Windows**, keep the repository in a folder with a short path, for example `git clone <address> C:\gnn-tfm`, or
+extract the ZIP file to such a folder. The repository name is long and the stored runs sit several folders deep, while
+Windows limits a file path to 260 characters by default.
+
 ## Contents
 
 | Path | Content |
